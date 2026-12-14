@@ -62,13 +62,31 @@
                   <button type="button" class="sleeve-btn" id="sleeveBtn" aria-expanded="false" aria-controls="sides" aria-label="Open the album: slide the record out of the sleeve"></button>
                 </div>
                 <div class="sface sface-back" id="sleeveBack" inert>
-                  <div class="about" tabindex="0" role="region" aria-labelledby="aboutTitle">
+                  <picture class="back-art">
+                    <source type="image/webp" srcset="assets/sleeve-back-1200.webp 1200w, assets/sleeve-back-2000.webp 2000w" sizes="(max-width: 1179px) min(100vw - 2.5rem, 400px), (max-width: 1439px) 31vw, 400px">
+                    <img src="assets/sleeve-back-2000.jpg" srcset="assets/sleeve-back-1200.jpg 1200w, assets/sleeve-back-2000.jpg 2000w" sizes="(max-width: 1179px) min(100vw - 2.5rem, 400px), (max-width: 1439px) 31vw, 400px" width="2000" height="2000" alt="Christmas Morning back cover: crimson with the tracklist, four black-and-white studio photos of the band, Chase’s liner notes, and credits" loading="lazy" decoding="async">
+                  </picture>
+                  <a class="back-full" href="assets/sleeve-back-2000.jpg" target="_blank" rel="noopener" aria-label="View the full-size back cover (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M10.5 7.5v6M7.5 10.5h6" stroke="currentColor" stroke-width="2"/></svg></a>
+                  <div class="about sr" id="aboutText">
                     <h2 id="aboutTitle">About the Project</h2>
+                    <p>Studio Live Recordings. LP X26MAS.</p>
+                    <ol>
+                      <li>Christmas Day in the Morning (I Saw Three Ships)</li>
+                      <li>Wexford Carol (Good People)</li>
+                      <li>Welcome to Our World</li>
+                      <li>I’ll Be Home For Christmas</li>
+                      <li>Christmas Song (Chestnuts Roasting On An Open Fire)</li>
+                      <li>Silver Bells</li>
+                    </ol>
+                    <p>Christmas Morning</p>
+                    <p>Presented in Glorious STEREO. Sound by Arrington Media.</p>
                     <p>This record is the product of a spontaneous moment of creative collaboration. We set up in one room, hit record, and played these songs the way they feel to me on Christmas morning: a little groggy, coffee in hand, before the house wakes up.</p>
                     <p>Nothing here is polished on purpose. There are no digital instruments and no AI. Just a band of friends, some old carols, a few standards I grew up on, and a song about God coming to live in our world. Some of the playing is rough, and I left it that way. That’s what real mornings sound like.</p>
+                    <p>I’m a husband and a dad to three girls. Christmas at our house is loud, sweet and messy, and the best part is usually the quiet before it all starts. This is music for that moment. Thank you to the band, and to Aaron for mixing and mastering it with care.</p>
+                    <p>Merry Christmas from our home to yours.</p>
                     <p class="about-sign">Chase</p>
-                    <p class="about-credits">Chase Arrington, vocals · Chris Kyle Ray, piano · Jose Granados, guitar · Luke Klepfer, drums · David Hokanson, engineer · Aaron Carpenter, mix &amp; master</p>
-                    <p class="about-fine">Christmas Morning is a digital release. The record is part of the artwork.</p>
+                    <p class="about-credits">Chris Kyle Ray - Piano&ensp;Jose Granados - Guitar&ensp;Luke Klepfer - Drums&ensp;David Hokanson - Engineer&ensp;Aaron Carpenter - Mix &amp; Master</p>
+                    <p class="about-fine">This album is a product of The Arrington Group LLC. Copyright 2026</p>
                   </div>
                 </div>
               </div>

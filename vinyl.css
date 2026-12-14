@@ -20,14 +20,6 @@
 .vinyl[data-open="false"] .sleeve-btn:hover{background:linear-gradient(110deg,transparent 40%,rgba(255,255,255,.14) 50%,transparent 60%)}
 
 /* Back of the sleeve */
-.sface-back::before{content:"";position:absolute;inset:2.4%;border:1px solid rgba(246,239,227,.28);pointer-events:none}
-.about{position:absolute;inset:0;padding:clamp(16px,5cqw,28px) clamp(18px,5.6cqw,30px);overflow:auto;display:flex;flex-direction:column;gap:.5em;font-size:clamp(11.2px,1.9cqw,13.4px);line-height:1.4;scrollbar-width:thin;scrollbar-color:rgba(246,239,227,.4) transparent}
-.about:focus-visible{outline:2px solid var(--gold);outline-offset:-6px}
-.about h2{font-size:1.75em;text-align:center;letter-spacing:.04em;margin:0 0 .2em;color:var(--cream)}
-.about p{margin:0;opacity:.94}
-.about-sign{font-family:var(--serif);font-style:italic;font-size:1.5em;line-height:1;opacity:1}
-.about-credits{font-size:.84em;opacity:.8;border-top:1px solid rgba(246,239,227,.25);padding-top:.6em;margin-top:auto!important}
-.about-fine{font-size:.78em;opacity:.65;font-style:italic}
 
 /* The record */
 .record-slide{position:absolute;left:calc(var(--S)*.015);top:calc(var(--S)*.015);width:var(--D);height:var(--D);z-index:1;transition:transform var(--t) var(--ease)}
@@ -98,7 +90,6 @@
   .vinyl[data-open="false"]:has(.sleeve-btn:hover) .record-slide{transform:translateY(0)}
   .vinyl[data-open="false"] .record-slide{animation-name:nudgey}
   @keyframes nudgey{0%,100%{transform:translateY(0)}40%{transform:translateY(5%)}}
-  .about{font-size:clamp(11px,3.4cqw,13px);line-height:1.36;gap:.42em;padding:15px 17px}
 }
 
 /* Reduced motion: no sliding, spinning, or 3D flips. Swap with a quick fade. */
@@ -121,3 +112,11 @@
     .vinyl[data-open="false"] .record-slide,.vinyl[data-open="false"]:has(.sleeve-btn:hover) .record-slide{transform:translateY(0)}
   }
 }
+
+/* Back of the sleeve: the official back-cover graphic. The text version is visually hidden (.sr) for search and screen readers. */
+.back-art{position:absolute;inset:0;display:block}
+.back-art img{width:100%;height:100%;object-fit:cover;display:block}
+.back-full{position:absolute;right:3.5%;bottom:3.5%;z-index:3;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:rgba(29,10,11,.72);color:var(--cream);border:1px solid rgba(246,239,227,.55);box-shadow:0 2px 8px rgba(0,0,0,.35);-webkit-tap-highlight-color:transparent}
+.back-full svg{width:20px;height:20px}
+.back-full:hover{background:rgba(29,10,11,.9)}
+.back-full:focus-visible{outline:3px solid var(--gold);outline-offset:2px}

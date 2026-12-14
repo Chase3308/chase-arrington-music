@@ -55,7 +55,7 @@
     st.back = !st.back;
     render(st.back ? "Sleeve turned over: About the Project." : "Sleeve turned to the front cover.");
     // The face that was just hidden is inert, so hand focus to the one now showing.
-    if (st.back && fromFront) back.querySelector(".about").focus({ preventScroll: true });
+    if (st.back && fromFront) back.querySelector(".back-full").focus({ preventScroll: true });
     else if (!st.back && fromBack) sleeveBtn.focus({ preventScroll: true });
   }
   function close() {
@@ -70,7 +70,8 @@
   turnBtn.addEventListener("click", turnSleeve);
   closeBtn.addEventListener("click", close);
   // Click the back of the sleeve (not while selecting text) to turn it over again.
-  back.addEventListener("click", function () {
+  back.addEventListener("click", function (e) {
+    if (e.target.closest && e.target.closest(".back-full")) return; // the zoom button opens the full-size back cover
     var sel = window.getSelection && window.getSelection().toString();
     if (!sel) turnSleeve();
   });
