@@ -56,7 +56,7 @@
 .sides-sub{margin:0;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(246,239,227,.7)}
 .tracks{list-style:none;margin:0;padding:0}
 .tracks[hidden]{display:none}
-.tracks li{display:grid;grid-template-columns:1.5rem 1fr auto;gap:.2rem .7rem;align-items:baseline;padding:.65rem 0;border-top:1px solid rgba(246,239,227,.14);animation:rowin .5s var(--ease) both}
+.tracks li{display:grid;grid-template-columns:1.5rem minmax(0,1fr) auto 2.4rem;gap:.2rem .7rem;align-items:baseline;padding:.65rem 0;border-top:1px solid rgba(246,239,227,.14);animation:rowin .5s var(--ease) both}
 .tracks li:nth-child(2){animation-delay:.06s}.tracks li:nth-child(3){animation-delay:.12s}
 @keyframes rowin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .t-n{font-family:var(--serif);font-size:1.25rem;color:var(--gold);font-weight:600}
@@ -126,3 +126,31 @@
   .back-full{width:26px;height:26px;right:1%;bottom:1%;background:rgba(29,10,11,.55);border-color:rgba(246,239,227,.4);box-shadow:none}
   .back-full svg{width:14px;height:14px}
 }
+
+/* "Record artifacts" toggle and dust/scratch overlay */
+.artifacts{display:flex;justify-content:center;margin:1rem 0 0}
+
+.artifact-toggle{display:inline-flex;align-items:center;gap:.6rem;padding:.35rem .5rem;border:0;background:none;color:var(--cream);font:inherit;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;cursor:pointer;opacity:.85}
+.artifact-toggle:hover{opacity:1}
+.artifact-toggle:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:999px}
+.artifact-track{position:relative;width:40px;height:22px;border-radius:999px;border:1px solid rgba(246,239,227,.55);background:rgba(246,239,227,.12);transition:background .25s,border-color .25s;flex:none}
+.artifact-knob{position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:var(--cream);transition:transform .25s}
+.artifact-toggle[aria-checked="true"] .artifact-track{background:var(--gold);border-color:var(--gold)}
+.artifact-toggle[aria-checked="true"] .artifact-knob{transform:translateX(18px);background:var(--crimson-deep)}
+.vinyl[data-open="true"] .artifacts{margin-top:.9rem}
+.vinyl .artifacts + .vinyl-hint{margin-top:.5rem}
+
+.sleeve,.record-slide{isolation:isolate}
+.sface-front::after,.rface::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .5s;mix-blend-mode:screen;
+ background:
+  repeating-linear-gradient(101deg,rgba(255,255,255,0) 0 37px,rgba(255,255,255,.16) 37px 38px,rgba(255,255,255,0) 38px 91px,rgba(255,250,235,.1) 91px 91.6px,rgba(255,255,255,0) 91.6px 160px),
+  repeating-linear-gradient(79deg,rgba(255,255,255,0) 0 63px,rgba(255,255,255,.09) 63px 63.7px,rgba(255,255,255,0) 63.7px 140px),
+  radial-gradient(circle at 22% 31%,rgba(255,255,255,.35) 0 1px,transparent 1.6px),
+  radial-gradient(circle at 71% 18%,rgba(255,255,255,.3) 0 1px,transparent 1.6px),
+  radial-gradient(circle at 64% 77%,rgba(255,255,255,.28) 0 1.2px,transparent 1.8px),
+  radial-gradient(circle at 35% 68%,rgba(255,255,255,.25) 0 .9px,transparent 1.5px),
+  radial-gradient(circle at 83% 52%,rgba(255,255,255,.3) 0 1px,transparent 1.6px),
+  radial-gradient(circle at 12% 84%,rgba(255,255,255,.22) 0 1px,transparent 1.6px)}
+.rface{position:absolute}
+.vinyl[data-artifacts="on"] .sface-front::after,.vinyl[data-artifacts="on"] .rface::after{opacity:.8}
+@media (prefers-reduced-motion:reduce){.artifact-knob,.artifact-track,.sface-front::after,.rface::after{transition:none}}
