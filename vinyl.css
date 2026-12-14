@@ -120,3 +120,9 @@
 .back-full svg{width:20px;height:20px}
 .back-full:hover{background:rgba(29,10,11,.9)}
 .back-full:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* Mobile: shrink the back-cover zoom button and tuck it into the corner so it clears the credits line */
+@media (max-width:759px){
+  .back-full{width:26px;height:26px;right:1%;bottom:1%;background:rgba(29,10,11,.55);border-color:rgba(246,239,227,.4);box-shadow:none}
+  .back-full svg{width:14px;height:14px}
+}
