@@ -22,7 +22,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=" js"</script>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="vinyl.css">
 </head>
 <body>
 
@@ -40,9 +42,68 @@
 
 <section class="hero" id="music">
   <div class="hero-inner">
-    <figure class="hero-art">
-      <img src="assets/cover.jpg" width="1100" height="1110" alt="Christmas Morning by Chase Arrington: cream LP sleeve with green vinyl on crimson" fetchpriority="high">
-    </figure>
+    <div class="hero-art">
+      <noscript><figure class="static-art"><img src="assets/cover.jpg" width="1100" height="1110" alt="Christmas Morning by Chase Arrington: cream LP sleeve with green vinyl on crimson"></figure></noscript>
+      <div class="vinyl" id="vinyl" data-open="false" data-side="A" data-back="false">
+        <div class="vinyl-stage">
+          <div class="vinyl-group">
+            <div class="record-slide">
+              <div class="record-spin">
+                <button type="button" class="record" id="recordBtn" aria-label="Flip the record to Side B" inert>
+                  <span class="rface rface-a" aria-hidden="true"><span class="rdisc"></span><svg viewBox="0 0 200 200" focusable="false"><circle cx="100" cy="100" r="77.5" fill="none" stroke="#041a0e" stroke-opacity=".7" stroke-width="1.1"/><circle cx="100" cy="100" r="78.9" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width=".5"/><circle cx="100" cy="100" r="56.6" fill="none" stroke="#041a0e" stroke-opacity=".7" stroke-width="1.1"/><circle cx="100" cy="100" r="58.0" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width=".5"/><circle cx="100" cy="100" r="35" fill="#f4ead7"/><circle cx="100" cy="100" r="33" fill="none" stroke="#721114" stroke-opacity=".3" stroke-width=".5"/><image href="assets/wordmark-crimson.png" x="84" y="71" width="32" height="19.5"/><text x="100" y="109" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="3.4" letter-spacing=".7" font-weight="600" fill="#4d0a0d">CHASE ARRINGTON</text><text x="100" y="121" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#721114">SIDE A</text><text x="100" y="127.6" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="3.4" letter-spacing=".6" font-weight="500" fill="#4d0a0d">TRACKS 1 · 2 · 3</text><text x="100" y="133.2" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="2.8" letter-spacing=".5" fill="#4d0a0d" fill-opacity=".75">LP X26MAS</text><circle cx="100" cy="100" r="2.3" fill="#0a2a17"/></svg></span>
+                  <span class="rface rface-b" aria-hidden="true"><span class="rdisc"></span><svg viewBox="0 0 200 200" focusable="false"><circle cx="100" cy="100" r="71.0" fill="none" stroke="#041a0e" stroke-opacity=".7" stroke-width="1.1"/><circle cx="100" cy="100" r="72.4" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width=".5"/><circle cx="100" cy="100" r="55.2" fill="none" stroke="#041a0e" stroke-opacity=".7" stroke-width="1.1"/><circle cx="100" cy="100" r="56.6" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width=".5"/><circle cx="100" cy="100" r="35" fill="#f4ead7"/><circle cx="100" cy="100" r="33" fill="none" stroke="#721114" stroke-opacity=".3" stroke-width=".5"/><image href="assets/wordmark-crimson.png" x="84" y="71" width="32" height="19.5"/><text x="100" y="109" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="3.4" letter-spacing=".7" font-weight="600" fill="#4d0a0d">CHASE ARRINGTON</text><text x="100" y="121" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#721114">SIDE B</text><text x="100" y="127.6" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="3.4" letter-spacing=".6" font-weight="500" fill="#4d0a0d">TRACKS 4 · 5 · 6</text><text x="100" y="133.2" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="2.8" letter-spacing=".5" fill="#4d0a0d" fill-opacity=".75">LP X26MAS</text><circle cx="100" cy="100" r="2.3" fill="#0a2a17"/></svg></span>
+                </button>
+              </div>
+            </div>
+            <div class="sleeve">
+              <div class="sleeve-flip">
+                <div class="sface sface-front" id="sleeveFront">
+                  <img src="assets/sleeve-front.jpg" width="960" height="960" alt="Christmas Morning by Chase Arrington, front cover: a cream LP sleeve with a crimson border, the title in red and green lettering, and Chase in a Santa hat and green bow tie" fetchpriority="high" decoding="async">
+                  <button type="button" class="sleeve-btn" id="sleeveBtn" aria-expanded="false" aria-controls="sides" aria-label="Open the album: slide the record out of the sleeve"></button>
+                </div>
+                <div class="sface sface-back" id="sleeveBack" inert>
+                  <div class="about" tabindex="0" role="region" aria-labelledby="aboutTitle">
+                    <h2 id="aboutTitle">About the Project</h2>
+                    <p>This record is the product of a spontaneous moment of creative collaboration. We set up in one room, hit record, and played these songs the way they feel to me on Christmas morning: a little groggy, coffee in hand, before the house wakes up.</p>
+                    <p>Nothing here is polished on purpose. There are no digital instruments and no AI. Just a band of friends, some old carols, a few standards I grew up on, and a song about God coming to live in our world. Some of the playing is rough, and I left it that way. That’s what real mornings sound like.</p>
+                    <p class="about-sign">Chase</p>
+                    <p class="about-credits">Chase Arrington, vocals · Chris Kyle Ray, piano · Jose Granados, guitar · Luke Klepfer, drums · David Hokanson, engineer · Aaron Carpenter, mix &amp; master</p>
+                    <p class="about-fine">Christmas Morning is a digital release. The record is part of the artwork.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="vinyl-hint" id="vinylHint" aria-hidden="true">Click the album to open it</p>
+        <div class="sides" id="sides" inert>
+          <div class="sides-inner">
+            <div class="sides-card">
+              <div class="sides-head">
+                <h2 class="sides-title" id="sidesTitle"><span id="sideName">Side A</span> <span class="sides-time" id="sideTime">8:04</span></h2>
+                <p class="sides-sub" id="sideSub">Tracks 1 to 3</p>
+              </div>
+              <ol class="tracks" id="tracksA" start="1">
+          <li><span class="t-n">1</span><span class="t-main"><span class="t-title">Christmas Day in the Morning <em>(I Saw Three Ships)</em></span><span class="t-by">Traditional</span></span><span class="t-time">2:28</span></li>
+          <li><span class="t-n">2</span><span class="t-main"><span class="t-title">Wexford Carol <em>(Good People)</em></span><span class="t-by">Traditional</span></span><span class="t-time">3:07</span></li>
+          <li><span class="t-n">3</span><span class="t-main"><span class="t-title">Welcome to Our World</span><span class="t-by">Chris Rice</span></span><span class="t-time">2:29</span></li>
+              </ol>
+              <ol class="tracks" id="tracksB" start="4" hidden>
+          <li><span class="t-n">4</span><span class="t-main"><span class="t-title">I’ll Be Home For Christmas</span><span class="t-by">Kim Gannon, Walter Kent, Buck Ram</span></span><span class="t-time">2:41</span></li>
+          <li><span class="t-n">5</span><span class="t-main"><span class="t-title">Christmas Song <em>(Chestnuts Roasting On An Open Fire)</em></span><span class="t-by">Mel Tormé, Robert Wells</span></span><span class="t-time">1:51</span></li>
+          <li><span class="t-n">6</span><span class="t-main"><span class="t-title">Silver Bells</span><span class="t-by">Jay Livingston, Ray Evans</span></span><span class="t-time">1:46</span></li>
+              </ol>
+              <div class="sides-actions">
+                <button type="button" class="vbtn" id="flipRecordBtn">Flip to Side B</button>
+                <button type="button" class="vbtn" id="turnSleeveBtn" aria-pressed="false">Turn the sleeve over</button>
+                <button type="button" class="vbtn vbtn-quiet" id="closeBtn">Put the record back</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="sr" id="vinylStatus" role="status" aria-live="polite"></p>
+      </div>
+    </div>
     <div class="hero-copy">
       <p class="eyebrow">New Release</p>
       <h1>Christmas Morning</h1>
@@ -105,5 +166,6 @@
 </footer>
 
 <script src="script.js"></script>
+<script src="vinyl.js" defer></script>
 </body>
 </html>
