@@ -111,7 +111,6 @@ footer{background:#1d0a0b;color:var(--cream);padding:2.5rem 1.25rem;text-align:c
 .scar-side{color:var(--ink);opacity:.6}
 .scar-title{font-family:var(--serif);font-weight:600;font-size:clamp(1.4rem,3.5vw,2rem);line-height:1.1;margin:0;flex:1 1 auto;color:var(--ink)}
 .scar-title em{font-weight:500;opacity:.8}
-.scar-listen{white-space:nowrap}
 .scar-thumbs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.7rem}
 .sc-thumb{display:flex;flex-direction:column;gap:.45rem;padding:0;border:0;background:none;cursor:pointer;text-align:left;color:var(--ink);font:inherit}
 .sc-thumb img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;opacity:.62;outline:2px solid transparent;outline-offset:2px;transition:opacity .2s}
@@ -131,7 +130,6 @@ footer{background:#1d0a0b;color:var(--cream);padding:2.5rem 1.25rem;text-align:c
 @media (max-width:759px){
   .scar-thumbs{scroll-padding-inline:1.25rem;padding-left:1.25rem;padding-right:1.25rem}
   .scar-meta{grid-template-columns:1fr}
-  .scar-listen{justify-self:start;margin-top:.4rem}
   .scar-nav{gap:.5rem;align-items:start}
   .scar-nav .scar-arrow{margin-top:.9rem}
   .scar-arrow{width:38px;height:38px;font-size:1.7rem}
