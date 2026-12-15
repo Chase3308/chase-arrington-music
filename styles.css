@@ -147,3 +147,11 @@ footer{background:#1d0a0b;color:var(--cream);padding:2.5rem 1.25rem;text-align:c
 .t-watch svg{width:18px;height:18px;fill:currentColor;margin-left:2px}
 .t-watch:hover{background:var(--cream);color:var(--crimson-deep)}
 .t-watch:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+.bts{padding:3rem 1.25rem;text-align:center}
+.bts-inner{max-width:980px;margin:0 auto}
+.bts .eyebrow{margin-bottom:1rem}
+.bts-grid{display:grid;grid-template-columns:1fr;gap:.75rem}
+.bts-grid img{width:100%;height:auto;display:block;border-radius:6px;object-fit:cover;aspect-ratio:3/4}
+@media (min-width:720px){.bts-grid{grid-template-columns:repeat(3,1fr);gap:1rem}}
+@media (min-width:860px){.bts{padding:5rem 2rem}}

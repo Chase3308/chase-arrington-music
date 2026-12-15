@@ -205,18 +205,14 @@
   </div>
 </section>
 
-<section class="podcast" id="podcast">
-  <div class="podcast-inner">
-    <p class="eyebrow dark">Podcast</p>
-    <a class="podcast-tile" href="https://chasearrington.transistor.fm" target="_blank" rel="noopener" aria-label="The Chase Arrington Podcast: listen on the show page (opens in a new tab)">
-      <!-- To swap the podcast art later, replace assets/podcast-cover.jpg (square, 1200x1200 or larger). -->
-      <img src="assets/podcast-cover.jpg" width="1200" height="1200" alt="Chase Arrington Podcast cover art: a hand-drawn ink sketch of a house, piano, camera, and checklist on graph paper, with the words Chase Arrington and A podcast about reality, purpose, and the next step." loading="lazy" decoding="async">
-      </picture>
-      <span class="podcast-cap">
-        <span class="podcast-name">The Chase Arrington Podcast</span>
-        <span class="podcast-cue">Listen &rarr;</span>
-      </span>
-    </a>
+<section class="bts" id="bts" aria-label="Behind the scenes">
+  <div class="bts-inner">
+    <p class="eyebrow dark">Behind the scenes</p>
+    <div class="bts-grid">
+      <img src="assets/bts/drums.jpg" width="900" height="1600" alt="Behind the scenes in the studio: the drummer seated at the kit." decoding="async">
+      <img src="assets/bts/mic.jpg" width="900" height="1600" alt="Behind the scenes in the studio: adjusting a microphone stand beside the drums." decoding="async">
+      <img src="assets/bts/piano.jpg" width="900" height="1600" alt="Behind the scenes in the studio: the pianist playing the piano." decoding="async">
+    </div>
   </div>
 </section>
 
@@ -228,7 +224,7 @@
     <form class="news-form" id="newsForm" method="post" novalidate>
       <label class="sr" for="newsEmail">Email address</label>
       <input type="email" id="newsEmail" name="email_address" placeholder="you@example.com" autocomplete="email" required>
-      <button type="submit" id="newsBtn">Sign up</button>
+      <button type="submit" id="newsBtn">Newsletter signup</button>
     </form>
     <p class="news-msg" id="newsMsg" role="status" aria-live="polite" hidden></p>
   </div>
