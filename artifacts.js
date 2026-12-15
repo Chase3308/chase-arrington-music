@@ -1,4 +1,4 @@
-// "Record artifacts": optional quiet vinyl crackle + dust overlay.
+// "Record artifacts": optional vinyl crackle + dust overlay. Crackle plays while the switch is on.
 // Crackle source: "Vinyl Record Crackle Loop" by OwlStorm on Freesound,
 //   https://freesound.org/people/OwlStorm/sounds/371583/
 //   License: Creative Commons 0 (CC0 1.0, public domain dedication),
@@ -9,7 +9,7 @@
   var vinyl = document.getElementById("vinyl");
   if (!toggle || !vinyl) return;
   var KEY = "cm-record-artifacts";
-  var GAIN = 0.0631; // about -24 dB
+  var GAIN = 0.45; // audible background crackle; was 0.0631 (about -24 dB), too quiet to hear
   var on = false;
   try { on = localStorage.getItem(KEY) === "1"; } catch (e) {}
 
@@ -26,13 +26,13 @@
   }
 
   function startCrackle() {
-    if (!on || !videoPlaying) return;
+    if (!on) return;
     var AC = window.AudioContext || window.webkitAudioContext;
     if (!AC) return;
     if (!ctx) ctx = new AC();
     if (ctx.state === "suspended") ctx.resume();
     loadBuffer().then(function (b) {
-      if (!on || !videoPlaying || src) return;
+      if (!on || src) return;
       src = ctx.createBufferSource();
       src.buffer = b;
       src.loop = true;
@@ -59,7 +59,7 @@
   function sync() {
     vinyl.setAttribute("data-artifacts", on ? "on" : "off");
     toggle.setAttribute("aria-checked", on ? "true" : "false");
-    if (on && videoPlaying) startCrackle(); else stopCrackle();
+    if (on) startCrackle(); else stopCrackle();
   }
 
   toggle.addEventListener("click", function () {

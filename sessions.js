@@ -107,15 +107,26 @@
   });
   player.addEventListener("click", function (e) { if (swiped) { e.stopPropagation(); e.preventDefault(); swiped = false; } }, true);
 
-  // "Watch session" buttons in the vinyl tracklist.
+  // Tracklist: the play button, or a click anywhere on the track row, jumps to that session and plays it.
+  function watchTrack(i) {
+    goTo(i, false);
+    var target = document.getElementById("video");
+    target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+    play(true);
+    status.textContent = "Playing video " + (i + 1) + " of " + VIDS.length + ": " + full(VIDS[i]);
+  }
   Array.prototype.forEach.call(document.querySelectorAll(".t-watch"), function (b) {
     b.addEventListener("click", function () {
-      var i = parseInt(b.getAttribute("data-track"), 10) || 0;
-      goTo(i, false);
-      var target = document.getElementById("video");
-      target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
-      play(true);
-      status.textContent = "Playing video " + (i + 1) + " of " + VIDS.length + ": " + full(VIDS[i]);
+      watchTrack(parseInt(b.getAttribute("data-track"), 10) || 0);
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll(".tracks li"), function (li) {
+    li.style.cursor = "pointer";
+    li.addEventListener("click", function (e) {
+      if (e.target.closest && e.target.closest(".t-watch")) return;
+      var b = li.querySelector(".t-watch");
+      if (!b) return;
+      watchTrack(parseInt(b.getAttribute("data-track"), 10) || 0);
     });
   });
 })();
