@@ -165,3 +165,138 @@ footer{background:#1d0a0b;color:var(--cream);padding:2.5rem 1.25rem;text-align:c
   .bts-pair{grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem}
 }
 @media (min-width:860px){.bts{padding:5rem 2rem}}
+
+.hero-listen{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.55rem 2.4rem;border:1px solid var(--cream);color:var(--cream);text-decoration:none;font-size:.82rem;letter-spacing:.28em;text-transform:uppercase;font-weight:600}
+.hero-listen:hover,.hero-listen:focus-visible{background:var(--cream);color:var(--crimson-deep)}
+
+.listen-page{background:#660607;color:var(--cream);min-height:100vh}
+.listen-main{max-width:460px;margin:0 auto;padding:2.5rem 1.25rem 4rem;text-align:center}
+.listen-cover{width:min(100%,340px);margin:0 auto 1.6rem;border-radius:2px;box-shadow:0 18px 44px rgba(0,0,0,.35)}
+.listen-main h1{font-family:var(--serif);font-size:clamp(2rem,7vw,3rem);font-weight:600;margin:.2rem 0 1.4rem}
+.service-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;text-align:left}
+.service-list a{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:58px;padding:.7rem 1.1rem;border:1px solid rgba(246,239,227,.35);border-radius:6px;text-decoration:none;color:var(--cream);font-weight:600}
+.service-list a:hover,.service-list a:focus-visible{background:rgba(246,239,227,.1)}
+.service-play{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;border:1px solid rgba(246,239,227,.55);border-radius:999px;padding:.35rem .85rem}
+.listen-back{margin:1.6rem 0 0}
+.listen-back a{color:var(--cream);text-underline-offset:4px}
+
+.service-icons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
+.service-icons a{flex-direction:column;justify-content:center;gap:.55rem;min-height:118px;padding:1rem .6rem .85rem;text-align:center}
+.service-logo{width:48px;height:48px;object-fit:contain;display:block}
+.service-logo.wide{width:92px;height:48px}
+.service-icons span{font-size:.86rem;font-weight:600}
+@media (min-width:560px){
+  .service-icons{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .listen-main{max-width:560px}
+}
+
+.service-wordmark{display:none}
+@media (max-width:699px){
+  .service-icons{grid-template-columns:1fr;gap:.7rem}
+  .service-icons a{flex-direction:row;justify-content:flex-start;align-items:center;min-height:68px;padding:.7rem 1.15rem;background:var(--cream);border-color:transparent}
+  .service-icons .service-logo,.service-icons span{display:none}
+  .service-wordmark{display:block;height:32px;width:auto;max-width:78%;object-fit:contain;object-position:left center}
+}
+
+@media (max-width:699px){
+  .service-icons a[aria-label="Listen on YouTube Music"] .service-wordmark{height:40px}
+  .service-icons a[aria-label="Listen on Amazon Music"] .service-wordmark{height:38px}
+}
+
+/* Listen page refinement: stacked official wordmarks on every size */
+.listen-main{max-width:440px;padding:1.6rem 1.15rem 3rem}
+.listen-cover{width:min(72%,250px);margin:0 auto 1.15rem;box-shadow:0 14px 32px rgba(0,0,0,.28)}
+.listen-main h1{font-size:clamp(1.8rem,6vw,2.5rem);margin:.15rem 0 1.15rem}
+.service-icons,
+.service-icons{display:grid;grid-template-columns:1fr;gap:.55rem}
+.service-icons a{
+  flex-direction:row;
+  justify-content:space-between;
+  align-items:center;
+  min-height:64px;
+  padding:.65rem 1rem .65rem 1.15rem;
+  background:var(--cream);
+  border:0;
+  border-radius:10px;
+  color:var(--crimson);
+}
+.service-icons a:hover,.service-icons a:focus-visible{background:#fffaf1}
+.service-icons .service-logo,
+.service-icons span:not(.service-play){display:none}
+.service-wordmark{display:block;height:28px;width:auto;max-width:68%;object-fit:contain;object-position:left center}
+.service-icons .service-play{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex:0 0 auto;
+  min-width:4.4rem;
+  min-height:34px;
+  padding:.3rem .8rem;
+  border:1px solid rgba(114,17,20,.35);
+  border-radius:999px;
+  color:var(--crimson);
+  font-size:.68rem;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  font-weight:600;
+}
+.service-icons a[aria-label="Listen on Spotify"] .service-wordmark{height:30px}
+.service-icons a[aria-label="Listen on Apple Music"] .service-wordmark{height:26px}
+.service-icons a[aria-label="Listen on YouTube Music"] .service-wordmark{height:28px}
+.service-icons a[aria-label="Listen on Amazon Music"] .service-wordmark{height:34px}
+.service-icons a[aria-label="Listen on Deezer"] .service-wordmark{height:24px}
+.service-icons a[aria-label="Listen on TIDAL"] .service-wordmark{height:16px}
+.service-icons a[aria-label="Listen on Pandora"] .service-wordmark{height:18px}
+.listen-back{margin-top:1.25rem}
+@media (min-width:700px){
+  .listen-main{padding-top:2.2rem}
+  .listen-cover{width:280px}
+}
+.service-icons a[aria-label="Listen on Amazon Music"] .service-wordmark{height:42px}
+.service-icons a[aria-label="Listen on Deezer"] .service-wordmark{height:28px}
+.service-icons a[aria-label="Listen on TIDAL"] .service-wordmark{height:22px}
+.service-icons a[aria-label="Listen on Pandora"] .service-wordmark{height:22px}
+.service-icons a[aria-label="Listen on YouTube Music"] .service-wordmark{height:30px}
+
+/* Cleaner listen page: flat sleeve, cream field, quiet rows */
+.listen-page{background:var(--cream);color:var(--ink)}
+.listen-page .topbar{background:var(--crimson-deep)}
+.listen-main{max-width:420px;padding:2rem 1.25rem 3.2rem}
+.listen-cover{
+  width:min(68%,220px);
+  margin:0 auto 1.35rem;
+  border-radius:0;
+  box-shadow:0 8px 22px rgba(36,23,22,.14);
+}
+.listen-main .eyebrow{color:var(--crimson)}
+.listen-main h1{
+  color:var(--crimson);
+  font-size:clamp(1.85rem,6vw,2.45rem);
+  font-weight:600;
+  margin:.15rem 0 1.35rem;
+}
+.service-icons{display:grid;grid-template-columns:1fr;gap:0;border-top:1px solid rgba(36,23,22,.16)}
+.service-icons li{border-bottom:1px solid rgba(36,23,22,.16)}
+.service-icons a{
+  flex-direction:row;
+  justify-content:space-between;
+  align-items:center;
+  min-height:62px;
+  padding:.7rem .15rem;
+  background:transparent;
+  border:0;
+  border-radius:0;
+  color:var(--ink);
+}
+.service-icons a:hover,.service-icons a:focus-visible{background:rgba(114,17,20,.04)}
+.service-icons .service-play{
+  min-width:auto;
+  min-height:0;
+  padding:0;
+  border:0;
+  border-radius:0;
+  color:var(--crimson);
+  font-size:.7rem;
+  letter-spacing:.2em;
+}
+.listen-back a{color:var(--crimson)}
