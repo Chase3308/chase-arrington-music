@@ -19,7 +19,7 @@
     <a href="../#music">Music</a>
     <a href="../#video">Video</a>
     <a href="../shop/">Shop</a>
-    <a href="../#newsletter">Newsletter</a>
+    <a href="#newsletter">Newsletter</a>
     <a href="../#contact">Contact</a>
   </nav>
 </header>
@@ -87,5 +87,21 @@
   </ul>
   <p class="listen-back"><a href="../">Back to the site</a></p>
 </main>
+
+<section class="news" id="newsletter">
+  <div class="news-inner">
+    <p class="eyebrow">Newsletter</p>
+    <h2>Stay in touch</h2>
+    <p class="sub">New music, studio videos, and the occasional note from me. No spam.</p>
+    <form class="news-form" id="newsForm" method="post" novalidate>
+      <label class="sr" for="newsEmail">Email address</label>
+      <input type="email" id="newsEmail" name="email_address" placeholder="you@example.com" autocomplete="email" required>
+      <button type="submit" id="newsBtn">Newsletter signup</button>
+    </form>
+    <p class="news-msg" id="newsMsg" role="status" aria-live="polite" hidden></p>
+  </div>
+</section>
+
+<script src="../script.js"></script>
 </body>
 </html>

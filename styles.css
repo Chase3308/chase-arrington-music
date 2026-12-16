@@ -373,3 +373,9 @@ footer{background:#1d0a0b;color:var(--cream);padding:2.5rem 1.25rem;text-align:c
   .shop-card-wide{display:flex;flex-direction:column}
   .shop-photo-scout{aspect-ratio:16/7}
 }
+
+/* Newsletter signup on the listen and shop pages */
+.listen-page .news{margin-top:1rem}
+.listen-page .news h2{font-family:var(--serif);font-weight:600;margin-top:0}
+.shop-listen{margin:1.6rem 0 0;text-align:center}
+.shop-listen a{color:var(--crimson);text-underline-offset:4px}
