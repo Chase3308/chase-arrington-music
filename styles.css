@@ -379,3 +379,20 @@ footer{background:#1d0a0b;color:var(--cream);padding:2.5rem 1.25rem;text-align:c
 .listen-page .news h2{font-family:var(--serif);font-weight:600;margin-top:0}
 .shop-listen{margin:1.6rem 0 0;text-align:center}
 .shop-listen a{color:var(--crimson);text-underline-offset:4px}
+
+/* Favorite things: 4 cards in a balanced 2x2 grid */
+.shop-grid.shop-grid-fav{grid-template-columns:1fr 1fr}
+@media (max-width:819px){
+  .shop-grid.shop-grid-fav > .shop-card:nth-child(3){grid-column:auto}
+  .shop-grid.shop-grid-fav > .shop-card:nth-child(3) .shop-photo{aspect-ratio:1/1}
+  .shop-grid.shop-grid-fav > .shop-card:nth-child(3) .shop-photo img{object-fit:cover}
+}
+
+/* Listen page: Christmas Morning Spotify playlist callout */
+.playlist-callout{display:flex;align-items:center;gap:.85rem;margin:1.6rem 0 0;padding:.95rem 1rem;background:var(--crimson);color:var(--cream);text-decoration:none;text-align:left;border:2px solid var(--crimson)}
+.playlist-callout:hover,.playlist-callout:focus-visible{background:var(--crimson-deep);border-color:var(--crimson-deep)}
+.playlist-callout img{width:38px;height:38px;flex:none;filter:brightness(0) invert(1)}
+.playlist-callout-text{display:flex;flex-direction:column;gap:.15rem;flex:1;min-width:0}
+.playlist-callout small{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--gold)}
+.playlist-callout strong{font-family:var(--serif);font-size:1.3rem;line-height:1.1;font-weight:600}
+.playlist-arrow{width:44px;height:22px;flex:none;color:var(--gold)}
