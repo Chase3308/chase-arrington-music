@@ -39,8 +39,21 @@
 .li-work-inner{max-width:760px;margin:0 auto}
 .li-work h2,.li-paths h2{font-size:clamp(2rem,6vw,2.8rem);color:var(--crimson);margin-bottom:.9rem}
 .li-work p{font-size:1.05rem;margin:0 0 1rem}
-.li-clients{list-style:none;padding:0;margin:1.25rem 0 0;display:flex;flex-wrap:wrap;gap:.5rem}
-.li-clients li{border:1px solid rgba(114,17,20,.25);border-radius:999px;padding:.35rem .85rem;font-size:.9rem;color:var(--crimson-deep);background:rgba(114,17,20,.04)}
+.li-work-inner{max-width:960px}
+.logo-wall{list-style:none;padding:0;margin:1.5rem 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+.logo-wall li{display:flex;align-items:center;justify-content:center;height:92px;padding:.9rem 1rem;border:1px solid rgba(114,17,20,.14);border-radius:12px;background:rgba(255,255,255,.38);transition:transform .18s,box-shadow .18s,background .18s}
+.logo-wall li:hover{transform:translateY(-2px);background:#fff;box-shadow:0 6px 18px rgba(77,10,13,.08)}
+.logo-wall img{width:100%;height:44px;max-width:100%;object-fit:contain;filter:grayscale(1) brightness(.35);opacity:.72;transition:opacity .18s}
+.logo-wall li:hover img{opacity:1}
+.logo-wall img.tall{height:62px}
+.logo-wall .wm{font-family:var(--serif);color:var(--ink);opacity:.72;text-align:center;line-height:1;transition:opacity .18s}
+.logo-wall li:hover .wm{opacity:1}
+.wm-uw{font-weight:700;font-size:1.75rem;letter-spacing:.01em}
+.wm-wm{font-family:var(--sans);font-weight:600;font-size:1.15rem;letter-spacing:.2em;text-transform:uppercase}
+.wm-bib{font-style:italic;font-weight:600;font-size:1.65rem}
+.logo-note{margin:1rem 0 0;font-size:.85rem;color:rgba(36,23,22,.65)}
+@media (min-width:600px){.logo-wall{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:900px){.logo-wall{grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem}.logo-wall li{height:104px}}
 
 .li-paths{padding:3rem 1.25rem 3.5rem;background:#efe6d6}
 .li-paths-inner{max-width:1080px;margin:0 auto}
@@ -94,20 +107,21 @@
     <p class="eyebrow dark">The work</p>
     <h2 id="about-title">What I&rsquo;ve worked on</h2>
     <p>Over the years I&rsquo;ve done client work for brands, organizations, and agencies across Dallas and beyond. A few of them:</p>
-    <ul class="li-clients" aria-label="Past client work">
-      <li>McLaren</li>
-      <li>Sam&rsquo;s Club</li>
-      <li>Topgolf</li>
-      <li>Korn Ferry</li>
-      <li>Baker Hughes</li>
-      <li>Dale Carnegie</li>
-      <li>United Way</li>
-      <li>Garden &amp; Gun</li>
-      <li>The Richards Group</li>
-      <li>WashMasters (training series with 97% completion)</li>
-      <li>LA Firemen&rsquo;s Benefit Association</li>
-      <li><em>Brothers In Blues</em> documentary</li>
+    <ul class="logo-wall" aria-label="Past client work">
+      <li><img src="/linkedin/logos/topgolf.svg" alt="Topgolf" loading="lazy" decoding="async"></li>
+      <li><img src="/linkedin/logos/mclaren.svg" alt="McLaren" loading="lazy" decoding="async"></li>
+      <li><img src="/linkedin/logos/sams-club.png" alt="Sam&rsquo;s Club" loading="lazy" decoding="async"></li>
+      <li><img src="/linkedin/logos/korn-ferry.png" alt="Korn Ferry" loading="lazy" decoding="async" class="tall"></li>
+      <li><img src="/linkedin/logos/baker-hughes.svg" alt="Baker Hughes" loading="lazy" decoding="async"></li>
+      <li><img src="/linkedin/logos/dale-carnegie.svg" alt="Dale Carnegie" loading="lazy" decoding="async" class="tall"></li>
+      <li><span class="wm wm-uw">United Way</span></li>
+      <li><img src="/linkedin/logos/garden-and-gun.png" alt="Garden &amp; Gun" loading="lazy" decoding="async"></li>
+      <li><img src="/linkedin/logos/richards-group.svg" alt="The Richards Group" loading="lazy" decoding="async" class="tall"></li>
+      <li><span class="wm wm-wm">WashMasters</span></li>
+      <li><img src="/linkedin/logos/la-firemens-benefit-association.png" alt="LA Firemen&rsquo;s Benefit Association" loading="lazy" decoding="async" class="tall"></li>
+      <li><span class="wm wm-bib">Brothers In Blues</span></li>
     </ul>
+    <p class="logo-note">Includes the WashMasters training series, which reached 97% completion, and the <em>Brothers In Blues</em> documentary.</p>
   </div>
 </section>
 
