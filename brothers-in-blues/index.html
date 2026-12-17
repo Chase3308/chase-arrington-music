@@ -66,6 +66,10 @@
 .gallery a:hover img{transform:scale(1.02)}
 .gallery figure.tall img{aspect-ratio:4/5;object-position:center 40%}
 .gallery figcaption{font-size:.92rem;margin-top:.5rem;opacity:.82}
+.gallery figure.la img{aspect-ratio:4/3;object-fit:contain;background:#1a1a1a}
+.gallery figure.la.lead{grid-column:1 / -1}
+.gallery figure.la.lead a{max-width:640px;margin:0 auto}
+.gallery figure.la.lead figcaption{text-align:center}
 
 .credits{display:grid;gap:.2rem 2rem;margin:1rem 0 0;padding:0}
 .credits div{display:grid;grid-template-columns:minmax(120px,180px) 1fr;gap:.4rem 1rem;padding:.6rem 0;border-bottom:1px solid rgba(114,17,20,.12)}
@@ -151,8 +155,24 @@
   <div class="bib-inner">
     <p class="eyebrow">Gallery</p>
     <h2 id="onset-title">Behind the scenes</h2>
-    <p>Stills and behind-the-scenes photos from a <em>Brothers In Blues</em> interview shoot in a guitar shop, November 2024.</p>
+    <p>On set in Los Angeles for the Eric Clapton and Jackson Browne interviews, September 2017, and stills from a <em>Brothers In Blues</em> interview shoot in a guitar shop, November 2024.</p>
     <div class="gallery">
+      <figure class="la lead">
+        <a href="photos/bib-chase-eric-clapton.jpg" data-lightbox><img src="photos/bib-chase-eric-clapton.jpg" alt="Chase Arrington standing beside Eric Clapton on set" width="640" height="480" loading="lazy"></a>
+        <figcaption>Chase Arrington and Eric Clapton on set in Los Angeles (Sep 2017)</figcaption>
+      </figure>
+      <figure class="la">
+        <a href="photos/bib-crew-with-eric-clapton.jpg" data-lightbox><img src="photos/bib-crew-with-eric-clapton.jpg" alt="Kirby Warnock, Eric Clapton, Joe, Chase Arrington, and Randel Bird together on set" width="640" height="480" loading="lazy"></a>
+        <figcaption>On set with Eric Clapton — Kirby Warnock, Eric Clapton, Joe, Chase Arrington, and Randel Bird</figcaption>
+      </figure>
+      <figure class="la">
+        <a href="photos/bib-chase-clapton-metal-puzzle.jpg" data-lightbox><img src="photos/bib-chase-clapton-metal-puzzle.jpg" alt="Chase Arrington working on a metal puzzle while Eric Clapton and Joe look on" width="640" height="480" loading="lazy"></a>
+        <figcaption>Between takes in Los Angeles — Chase working on Eric Clapton's metal puzzle with Clapton and Joe looking on</figcaption>
+      </figure>
+      <figure class="la">
+        <a href="photos/bib-crew-with-jackson-browne.jpg" data-lightbox><img src="photos/bib-crew-with-jackson-browne.jpg" alt="The film crew posing with Jackson Browne on set" width="640" height="480" loading="lazy"></a>
+        <figcaption>Crew on set with Jackson Browne in Los Angeles (Sep 2017)</figcaption>
+      </figure>
       <figure class="feature">
         <a href="photos/bib-jimmie-vaughan-interview.jpg" data-lightbox><img src="photos/bib-jimmie-vaughan-interview.jpg" alt="Interview subject seated with a black electric guitar beside the Brothers In Blues poster" width="1600" height="900" loading="lazy"></a>
         <figcaption>Interview setup beside the <em>Brothers In Blues</em> poster.</figcaption>
