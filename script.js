@@ -3,7 +3,7 @@
 // NEWSLETTER_FORM_ACTION: paste the signup form's POST URL here (for example a Kit form endpoint
 // like "https://app.kit.com/forms/XXXXXXX/subscriptions"). While it is empty, the form shows
 // a friendly "Signups open soon" state and nothing is sent anywhere.
-var NEWSLETTER_FORM_ACTION = "https://app.kit.com/forms/10328221/subscriptions";
+var NEWSLETTER_FORM_ACTION = "https://app.kit.com/forms/10352908/subscriptions";
 
 (function () {
   var form = document.getElementById("newsForm");

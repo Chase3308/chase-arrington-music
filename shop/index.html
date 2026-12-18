@@ -1071,12 +1071,12 @@ footer a{opacity:.8;margin:0 .6rem;text-decoration:none}
   </div>
 </main>
 
-<!-- Kit Waitlist Form (10328221) for SCOUT Journal & Wynnie, Hunter & Kay -->
+<!-- Kit Waitlist Form (10352908) for SCOUT Journal & Wynnie, Hunter & Kay -->
 <section class="waitlist-band" id="waitlist">
   <div class="waitlist-inner">
     <h2>Reserve SCOUT Journal &amp; Wynnie, Hunter &amp; Kay.</h2>
     <p>Reserve a place by email—no payment today—for the SCOUT pocket field journal, <em>Wynnie, Hunter &amp; Kay</em> from SCOUT Publishing Co., and new music notes.</p>
-    <form class="kit-form" id="scoutForm" action="https://app.kit.com/forms/10328221/subscriptions" method="post" data-kit-form="10328221" novalidate>
+    <form class="kit-form" id="scoutForm" action="https://app.kit.com/forms/10352908/subscriptions" method="post" data-kit-form="10352908" novalidate>
       <label class="sr" for="waitEmail">Email address</label>
       <input type="email" id="waitEmail" name="email_address" placeholder="you@example.com" required>
       <button type="submit">Join the Waitlist</button>
@@ -1543,15 +1543,15 @@ footer a{opacity:.8;margin:0 .6rem;text-decoration:none}
 
   document.addEventListener('click', e => { if (!e.target.closest('.scene-popup')) closeAllPopups(null); });
 
-  // Waitlist Kit Form (10328221)
+  // Waitlist Kit Form (10352908)
   document.getElementById('scoutForm').addEventListener('submit', e => {
     e.preventDefault();
     const em = document.getElementById('waitEmail').value.trim();
     const msg = document.getElementById('kitMsg');
     if (!em || !em.includes('@')) { msg.textContent = 'Enter a valid email address.'; return; }
     playSFX('chime');
-    msg.textContent = 'Spot reserved for ' + em + ' on Kit waitlist (form 10328221).';
-    if (typeof gtag === 'function') gtag('event', 'waitlist_submit', { form_id: '10328221' });
+    msg.textContent = 'Spot reserved for ' + em + ' on Kit waitlist (form 10352908).';
+    if (typeof gtag === 'function') gtag('event', 'waitlist_submit', { form_id: '10352908' });
     e.target.reset();
   });
 
