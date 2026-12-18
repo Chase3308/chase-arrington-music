@@ -3,15 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shop — Chase Arrington</title>
-<meta name="description" content="A small shop from Chase Arrington: favorite things, digital downloads, and corporate offers.">
-<meta name="theme-color" content="#721114">
+<title>Shop — A Christmas Morning Paper Storybook · Chase Arrington</title>
+<meta name="description" content="Walk through Christmas morning with Chase Arrington — borderless silhouette cutouts, cozy sound effects, SCOUT Journal, Dutch Baby oven, Nativity, and Christmas tree gifts.">
+<link rel="canonical" href="https://chasearrington.com/shop/">
+<meta property="og:title" content="Shop — A Christmas Morning Paper Storybook · Chase Arrington">
+<meta property="og:description" content="Walk through Christmas morning with Chase Arrington — borderless silhouette cutouts, cozy sound effects, SCOUT Journal, Dutch Baby oven, Nativity, and Christmas tree gifts.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chasearrington.com/shop/">
+<meta property="og:image" content="https://chasearrington.com/shop/assets/sleeve-front.jpg">
+<meta property="og:image:width" content="960">
+<meta property="og:image:height" content="960">
+<meta property="og:image:alt" content="Christmas Morning by Chase Arrington, front cover">
+<meta name="theme-color" content="#0b1024">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23721114'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='%23f6efe3' font-family='Georgia,serif'%3ECA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=visual6">
-<!-- Google tag (gtag.js) -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XZN7RC7E92"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -19,141 +26,1541 @@
   gtag('js', new Date());
   gtag('config', 'G-XZN7RC7E92');
 </script>
+<style>
+:root{
+  --crimson:#721114;
+  --crimson-deep:#4d0a0d;
+  --paper:#fcf8f0;
+  --paper-warm:#f4ead8;
+  --ink:#231614;
+  --ink-soft:#5b4a43;
+  --gold:#e4be6c;
+  --pine:#2b4a2b;
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --sans:"DM Sans",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:var(--sans);color:var(--ink);
+  background:#090e20;overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+button{font-family:inherit;-webkit-tap-highlight-color:transparent}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ============================================================
+   LUSH TIME-OF-DAY ATMOSPHERIC BACKDROPS + STARFIELD + SNOW
+   ============================================================ */
+.ambiance-bg{position:fixed;inset:0;z-index:-4;background:linear-gradient(180deg,#080d1e,#161f3a)}
+.ambiance-layer{
+  position:fixed;inset:0;z-index:-3;opacity:0;pointer-events:none;
+  transition:opacity 1.15s cubic-bezier(.4,0,.2,1);
+}
+.ambiance-layer.is-on{opacity:1}
+.amb-night-tea{
+  background:
+    radial-gradient(circle at 24% 38%,rgba(255,184,88,.28),transparent 42%),
+    radial-gradient(circle at 80% 16%,rgba(130,166,245,.2),transparent 46%),
+    radial-gradient(circle at 50% 95%,rgba(44,35,76,.48),transparent 55%),
+    linear-gradient(180deg,#070b1a 0%,#121a35 55%,#1e2242 100%);
+}
+.amb-night-scout{
+  background:
+    radial-gradient(circle at 72% 42%,rgba(242,184,104,.24),transparent 45%),
+    radial-gradient(circle at 18% 20%,rgba(116,144,218,.18),transparent 48%),
+    linear-gradient(180deg,#0d1329 0%,#1c1c36 55%,#2b2038 100%);
+}
+.amb-pre-dawn{
+  background:
+    radial-gradient(circle at 24% 62%,rgba(255,182,140,.52),transparent 50%),
+    radial-gradient(circle at 78% 18%,rgba(92,118,176,.35),transparent 48%),
+    linear-gradient(180deg,#1c2b4e 0%,#635275 42%,#c9847c 76%,#f0bd94 100%);
+}
+.amb-dawn-coffee{
+  background:
+    radial-gradient(circle at 76% 35%,rgba(255,224,166,.58),transparent 50%),
+    radial-gradient(circle at 18% 72%,rgba(222,168,118,.34),transparent 52%),
+    linear-gradient(180deg,#dfaf84 0%,#f1d6b3 55%,#f8ead4 100%);
+}
+.amb-stairs{
+  background:
+    radial-gradient(circle at 30% 35%,rgba(255,234,182,.65),transparent 52%),
+    radial-gradient(circle at 82% 70%,rgba(228,176,118,.3),transparent 50%),
+    linear-gradient(180deg,#f3e0c2 0%,#fbf0dc 100%);
+}
+.amb-morning-prep{
+  background:
+    radial-gradient(circle at 28% 30%,rgba(255,248,224,.78),transparent 54%),
+    linear-gradient(180deg,#f5e6c8 0%,#fcf4e4 100%);
+}
+.amb-oven-glow{
+  background:
+    radial-gradient(circle at 38% 52%,rgba(255,164,48,.42),transparent 48%),
+    radial-gradient(circle at 80% 25%,rgba(148,58,20,.32),transparent 50%),
+    linear-gradient(180deg,#1b0c08 0%,#3a180d 52%,#1c0d09 100%);
+}
+.amb-table-sun{
+  background:
+    radial-gradient(circle at 70% 28%,rgba(255,240,188,.72),transparent 52%),
+    radial-gradient(circle at 20% 80%,rgba(232,190,128,.34),transparent 52%),
+    linear-gradient(180deg,#faf0da 0%,#f0dbb8 100%);
+}
+.amb-nativity-candle{
+  background:
+    radial-gradient(circle at 66% 46%,rgba(255,198,96,.42),transparent 46%),
+    radial-gradient(circle at 25% 20%,rgba(116,136,196,.18),transparent 45%),
+    linear-gradient(180deg,#170c0a 0%,#351c12 54%,#180c09 100%);
+}
+.amb-gifts-tree{
+  background:
+    radial-gradient(circle at 32% 42%,rgba(255,208,118,.38),transparent 48%),
+    radial-gradient(circle at 78% 72%,rgba(43,74,43,.22),transparent 50%),
+    linear-gradient(180deg,#e9cfa9 0%,#f6e6cc 56%,#efe0c6 100%);
+}
+.amb-finale{
+  background:
+    radial-gradient(circle at 50% 40%,rgba(255,212,116,.46),transparent 52%),
+    radial-gradient(circle at 20% 80%,rgba(114,17,20,.36),transparent 50%),
+    linear-gradient(180deg,#3d0c0e 0%,#631216 55%,#2b120e 100%);
+}
+
+/* Subtle cotton-paper grain */
+.paper-grain{
+  position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.15;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+  mix-blend-mode:overlay;
+}
+
+/* Lightweight Festive Snowfall + Night Stars (fades out gently in warm daylight) */
+.snow-layer{
+  position:fixed;inset:0;z-index:2;pointer-events:none;overflow:hidden;
+  transition:opacity 1s ease;
+}
+body.is-light-mood .snow-layer{opacity:.18}
+.flake{
+  position:absolute;top:-12px;border-radius:50%;
+  background:rgba(255,250,242,.75);
+  animation:snowDrift linear infinite;
+}
+@keyframes snowDrift{
+  0%{transform:translate3d(0,0,0)}
+  100%{transform:translate3d(28px,105vh,0)}
+}
+
+/* Sticky Topbar */
+.topbar{
+  position:sticky;top:0;z-index:55;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.78rem 1.35rem;
+  background:rgba(26,9,10,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  color:#f6efe3;border-bottom:1px solid rgba(246,239,227,.1);
+}
+.brand{font-family:var(--serif);font-size:1.35rem;font-weight:700;letter-spacing:.04em;text-decoration:none}
+.topbar nav{display:flex;gap:1.05rem}
+.topbar nav a{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;opacity:.82}
+.topbar nav a:hover,.topbar nav a.is-active{opacity:1;color:var(--gold);text-decoration:underline;text-underline-offset:5px}
+
+/* Floating HUD Pills: Sound Toggle + Clock */
+.hud-pills{
+  position:fixed;right:14px;bottom:14px;z-index:50;
+  display:flex;align-items:center;gap:.45rem;flex-wrap:wrap;justify-content:flex-end;
+}
+.hud-pill{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.46rem .84rem;border-radius:999px;
+  background:rgba(252,248,240,.95);color:var(--ink);
+  border:1.5px solid rgba(114,17,20,.28);
+  box-shadow:0 10px 24px rgba(0,0,0,.3);
+  font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+}
+.sound-btn{cursor:pointer;background:var(--crimson-deep);color:#f6efe3;border-color:rgba(228,190,108,.6)}
+.sound-btn.is-muted{background:rgba(252,248,240,.92);color:var(--ink-soft)}
+.clock-dot{width:7px;height:7px;border-radius:50%;background:var(--crimson);animation:pinPulse 1.8s infinite}
+
+/* Festive Borderless Pine & Holly SVG Corners */
+.festive-corner{
+  position:absolute;pointer-events:none;z-index:3;opacity:.92;
+  filter:drop-shadow(0 8px 14px rgba(0,0,0,.32));
+}
+
+/* Hero */
+.hero{position:relative;padding:3.4rem 1.25rem 3.2rem;text-align:center;color:#f6efe3;overflow:hidden}
+.hero-inner{max-width:700px;margin:0 auto;position:relative;z-index:4}
+.hero-kicker{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:.8rem}
+.hero-wordmark{width:min(285px,70vw);margin:0 auto .85rem;filter:drop-shadow(0 12px 26px rgba(0,0,0,.44))}
+.hero h1{font-family:var(--serif);font-size:clamp(2.35rem,5.8vw,3.95rem);font-weight:600;line-height:1.05;margin:0 0 .7rem}
+.hero p{font-size:1.02rem;color:rgba(246,239,227,.86);max-width:48ch;margin:0 auto 1.35rem}
+.hero-hint{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.48rem 1rem;border-radius:999px;
+  border:1px dashed rgba(228,190,108,.55);background:rgba(255,255,255,.06);
+  font-size:.76rem;color:var(--gold);font-weight:600;
+}
+
+/* ============================================================
+   OPEN-CANVAS ROADMAP WITH GENEROUS STORYBOOK PACING
+   ============================================================ */
+.roadmap-stage{
+  position:relative;max-width:1180px;margin:0 auto;
+  padding:3rem 1.25rem 6rem;
+}
+.road-svg-wrap{position:absolute;inset:0;pointer-events:none;z-index:1}
+#roadSvg{width:100%;height:100%;overflow:visible}
+#roadStitchBg{fill:none;stroke:rgba(252,248,240,.28);stroke-width:3;stroke-dasharray:9 11;stroke-linecap:round}
+body.is-light-mood #roadStitchBg{stroke:rgba(114,17,20,.2)}
+#roadStitchProg{fill:none;stroke:var(--gold);stroke-width:4;stroke-dasharray:12 8;stroke-linecap:round;filter:drop-shadow(0 2px 8px rgba(0,0,0,.28))}
+body.is-light-mood #roadStitchProg{stroke:var(--crimson)}
+
+/* Chase Silhouette Traveler + Respectful Hat-Off Animation at Nativity! */
+.traveler{
+  position:absolute;top:0;left:0;width:82px;height:100px;
+  margin-left:-41px;margin-top:-50px;z-index:32;pointer-events:auto;cursor:pointer;
+  will-change:transform;
+}
+.traveler-flip{width:100%;height:100%;position:relative;transition:transform .34s cubic-bezier(.34,1.56,.64,1)}
+.traveler.facing-right .traveler-flip{transform:scaleX(-1)}
+.traveler img.chase-face{
+  width:100%;height:100%;object-fit:contain;
+  filter:drop-shadow(0 12px 16px rgba(0,0,0,.44));
+  animation:paperStepBob 1.1s steps(4,end) infinite;
+  transition:transform .6s ease;
+}
+/* Respectful bow & hat-off badge when arriving at the Nativity */
+.traveler.hat-off img.chase-face{
+  animation:none;
+  transform:rotate(8deg) translateY(4px) scale(.95);
+}
+.hat-off-icon{
+  position:absolute;top:-26px;left:50%;transform:translateX(-50%) translateY(10px) scale(.5);
+  opacity:0;pointer-events:none;
+  transition:all .65s cubic-bezier(.34,1.4,.64,1);
+  display:flex;align-items:center;gap:4px;white-space:nowrap;
+  background:rgba(28,14,10,.9);color:var(--gold);
+  border:1px solid rgba(228,190,108,.6);
+  padding:3px 9px;border-radius:999px;font-size:.64rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+}
+.traveler.hat-off .hat-off-icon{
+  opacity:1;transform:translateX(-50%) translateY(-4px) scale(1);
+}
+@keyframes paperStepBob{
+  0%{transform:translateY(0) rotate(-3deg)}
+  25%{transform:translateY(-5px) rotate(1deg)}
+  50%{transform:translateY(-2px) rotate(3deg)}
+  75%{transform:translateY(-6px) rotate(-1deg)}
+  100%{transform:translateY(0) rotate(-3deg)}
+}
+
+/* ============================================================
+   GENEROUS SCROLL DISTANCE BETWEEN STOPS (1.2-1.5+ VIEWPORT BEATS)
+   ============================================================ */
+.scenes{
+  position:relative;z-index:5;
+  display:flex;flex-direction:column;
+  gap:clamp(340px, 46vh, 520px);
+}
+.scene{
+  position:relative;display:grid;
+  grid-template-columns:1fr 124px 1fr;
+  align-items:center;gap:1.25rem;
+  opacity:.08;transform:translateY(42px) scale(.96);
+  transition:opacity .8s cubic-bezier(.22,.8,.24,1),transform .8s cubic-bezier(.22,.8,.24,1);
+}
+.scene.is-visible{opacity:1;transform:translateY(0) scale(1)}
+.scene-node{
+  grid-column:2;justify-self:center;width:15px;height:15px;border-radius:50%;
+  background:var(--gold);box-shadow:0 0 0 7px rgba(228,190,108,.24);
+}
+body.is-light-mood .scene-node{background:var(--crimson);box-shadow:0 0 0 7px rgba(114,17,20,.14)}
+.scene-left .open-scene{grid-column:1;grid-row:1}
+.scene-left .scene-whisper{grid-column:3;grid-row:1}
+.scene-right .open-scene{grid-column:3;grid-row:1}
+.scene-right .scene-whisper{grid-column:1;grid-row:1;text-align:right}
+.scene.scene-full{grid-template-columns:1fr;max-width:1020px;margin:0 auto;width:100%}
+
+.scene-label{
+  display:inline-flex;align-items:center;gap:.55rem;
+  font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:.75rem;
+}
+body.is-light-mood .scene-label{color:var(--crimson)}
+.scene-label .line{width:24px;height:1.5px;background:currentColor;opacity:.6}
+
+.scene-whisper{
+  padding:0 1rem;font-family:var(--serif);font-style:italic;
+  font-size:1.45rem;line-height:1.35;color:rgba(252,248,240,.8);
+  transition:color .6s ease;
+}
+body.is-light-mood .scene-whisper{color:rgba(35,22,20,.68)}
+.scene-whisper small{
+  display:block;margin-top:.35rem;font-family:var(--sans);font-style:normal;
+  font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);
+}
+body.is-light-mood .scene-whisper small{color:var(--crimson)}
+
+/* Open Borderless Cutout Stage */
+.open-scene{
+  position:relative;min-height:360px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+}
+.cutout-stage{
+  position:relative;width:100%;min-height:330px;
+  display:flex;align-items:center;justify-content:center;
+}
+.sil-obj{
+  position:relative;background:none;border:0;padding:0;cursor:pointer;
+  transition:transform .34s cubic-bezier(.34,1.56,.64,1),filter .3s ease;
+  filter:drop-shadow(0 20px 26px rgba(0,0,0,.44));
+}
+body.is-light-mood .sil-obj{filter:drop-shadow(0 18px 24px rgba(48,28,16,.24))}
+.sil-obj:hover{
+  transform:scale(1.06) rotate(var(--hover-rot,3deg)) translateY(-5px) !important;
+  z-index:16;
+}
+.sil-abs{position:absolute}
+
+.pin-dot{
+  position:absolute;width:30px;height:30px;border-radius:50%;
+  background:rgba(252,248,240,.96);color:var(--crimson-deep);
+  border:2px solid var(--crimson);font-size:16px;font-weight:800;line-height:1;
+  display:grid;place-items:center;box-shadow:0 6px 14px rgba(0,0,0,.32);
+  cursor:pointer;z-index:18;transition:transform .2s ease,background .2s ease,color .2s ease;
+}
+.pin-dot::after{
+  content:"";position:absolute;inset:-6px;border-radius:50%;
+  border:1.5px solid rgba(252,248,240,.85);animation:pinPulse 2s ease-out infinite;
+}
+.pin-dot:hover{transform:scale(1.16);background:var(--crimson);color:#fff}
+@keyframes pinPulse{0%{transform:scale(.85);opacity:.9}100%{transform:scale(1.55);opacity:0}}
+
+.micro-pill{
+  position:absolute;top:4px;right:8px;z-index:18;
+  padding:.38rem .78rem;border-radius:999px;
+  background:rgba(252,248,240,.14);color:#f6efe3;
+  border:1px solid rgba(252,248,240,.34);backdrop-filter:blur(6px);
+  font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;
+}
+body.is-light-mood .micro-pill{background:rgba(35,22,20,.08);color:var(--ink);border-color:rgba(35,22,20,.2)}
+
+/* Contained In-Scene Paper Note Pop-Up */
+.scene-popup{
+  position:absolute;left:50%;bottom:6px;width:min(345px,94%);
+  transform:translateX(-50%) translateY(14px) scale(.92) rotate(1.2deg);
+  background:var(--paper);color:var(--ink);border-radius:8px;padding:1rem 1.1rem 1.05rem;
+  box-shadow:0 24px 52px rgba(0,0,0,.44);z-index:30;opacity:0;pointer-events:none;
+  transition:opacity .26s ease,transform .32s cubic-bezier(.34,1.45,.64,1);
+}
+.scene-popup.is-open{opacity:1;pointer-events:auto;transform:translateX(-50%) translateY(0) scale(1) rotate(-.4deg)}
+.pop-close{position:absolute;top:8px;right:8px;width:28px;height:28px;border-radius:50%;border:1px solid rgba(35,22,20,.14);background:#fff;color:var(--ink);font-size:16px;cursor:pointer}
+.pop-tag{font-size:.62rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--crimson);margin-bottom:.2rem}
+.pop-title{font-family:var(--serif);font-size:1.38rem;font-weight:700;line-height:1.12;margin:0 1.6rem .35rem 0}
+.pop-note{font-size:.83rem;color:var(--ink-soft);line-height:1.45;margin:0 0 .8rem}
+.pop-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.pop-btn{
+  display:inline-flex;align-items:center;gap:.35rem;padding:.52rem .96rem;border-radius:999px;
+  background:var(--crimson);color:#fff;font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  text-decoration:none;border:0;cursor:pointer;
+}
+.pop-btn:hover{background:var(--crimson-deep)}
+.pop-btn.secondary{background:var(--paper-warm);color:var(--ink)}
+
+/* Scene 1: Lamp Halo & Steam */
+.ambient-halo{position:absolute;width:300px;height:300px;border-radius:50%;pointer-events:none;z-index:0;filter:blur(38px);transition:opacity .5s ease}
+.tea-halo{background:radial-gradient(circle,rgba(255,186,88,.5),transparent 70%)}
+.open-scene.lamp-off .tea-halo{opacity:.07}
+.open-scene.lamp-off .tea-mug-sil{filter:brightness(.55) drop-shadow(0 20px 26px rgba(0,0,0,.6))}
+.paper-steam{position:absolute;pointer-events:none;z-index:9}
+.paper-steam path{fill:none;stroke:rgba(255,250,242,.72);stroke-width:3;stroke-linecap:round;stroke-dasharray:6 6;animation:steamCurl 2.3s steps(6,end) infinite}
+.paper-steam path:nth-child(2){animation-delay:.75s}
+@keyframes steamCurl{0%{transform:translateY(10px) scale(.9);opacity:0}30%{opacity:.85}100%{transform:translateY(-30px) scale(1.15);opacity:0}}
+
+/* Scene 2: Prominent SCOUT Journal Writing + Full-Size Brass Bolt Action Pen */
+.scout-stage{min-height:390px}
+.ink-stroke-svg{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:240px;height:90px;pointer-events:none;z-index:12;
+}
+.ink-path{
+  fill:none;stroke:#2d1c16;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round;
+  stroke-dasharray:520;stroke-dashoffset:520;
+  transition:stroke-dashoffset 2.4s cubic-bezier(.35,.05,.25,1);
+}
+.scout-writing .ink-path{stroke-dashoffset:0}
+.brass-pen-obj{
+  left:18%;bottom:10%;width:min(285px,82%);transform:rotate(-14deg);z-index:14;
+  transition:transform 2s cubic-bezier(.35,.1,.25,1);
+}
+.scout-writing .brass-pen-obj{transform:translate(28px,-18px) rotate(-10deg)}
+
+/* Scene 4b: Kids Running Down the Stairs */
+.stairs-stage{
+  position:relative;width:100%;max-width:440px;min-height:280px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+}
+.step-prints{display:flex;flex-direction:column;gap:16px;width:100%;padding:1rem}
+.step-row{
+  display:flex;align-items:center;gap:14px;
+  opacity:0;transform:translateX(-20px) scale(.9);
+  transition:all .45s cubic-bezier(.34,1.5,.64,1);
+}
+.stairs-active .step-row{opacity:1;transform:translateX(0) scale(1)}
+.stairs-active .step-row:nth-child(2){transition-delay:.18s;margin-left:38px}
+.stairs-active .step-row:nth-child(3){transition-delay:.36s;margin-left:76px}
+.stairs-active .step-row:nth-child(4){transition-delay:.54s;margin-left:114px}
+.step-bar{
+  height:10px;width:110px;border-radius:999px;
+  background:linear-gradient(90deg,var(--crimson),var(--gold));
+  box-shadow:0 6px 14px rgba(114,17,20,.2);
+}
+.step-tag{font-family:var(--serif);font-style:italic;font-size:1.18rem;color:var(--ink)}
+
+/* ============================================================
+   SCENE 6: MOBILE-SAFARI-FIXED BORDERLESS HERO OVEN
+   ============================================================ */
+.oven-open-stage{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  align-items:center;padding:1rem 0;width:100%;
+}
+.oven-silhouette{
+  position:relative;width:100%;max-width:520px;margin:0 auto;
+  background:linear-gradient(180deg,#3d3531 0%,#231e1c 100%);
+  border-radius:18px;padding:1rem;
+  box-shadow:0 28px 60px rgba(0,0,0,.62),0 0 85px rgba(255,168,54,.2);
+  -webkit-transform:translateZ(0);transform:translateZ(0);
+}
+.oven-bar{
+  display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+  padding-bottom:.65rem;margin-bottom:.75rem;border-bottom:1px solid rgba(255,255,255,.09);
+}
+.oven-knobs{display:flex;gap:7px}
+.oven-knobs span{width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e6ddd4,#6a605a)}
+.oven-clock{
+  font-family:monospace;font-weight:700;font-size:.96rem;letter-spacing:.12em;
+  background:#110b09;color:#ffbe68;padding:.24rem .64rem;border-radius:6px;
+}
+.oven-window{
+  position:relative;width:100%;height:240px;border-radius:10px;
+  background:#0c0706;overflow:hidden;
+  -webkit-transform:translateZ(0);transform:translateZ(0);
+}
+.oven-cavity{
+  position:absolute;inset:0;
+  background:radial-gradient(circle at 50% 20%,rgba(80,55,40,.22),#0a0605 78%);
+  display:flex;align-items:flex-end;justify-content:center;padding-bottom:14px;
+  transition:background .6s ease;
+}
+.oven-open-stage.light-on .oven-cavity{
+  background:radial-gradient(circle at 50% 12%,rgba(255,216,125,.94) 0%,rgba(232,126,38,.54) 48%,rgba(58,22,8,.96) 100%);
+}
+.oven-lamp{
+  position:absolute;top:8px;left:50%;transform:translateX(-50%);
+  width:30px;height:12px;border-radius:0 0 14px 14px;background:#443934;transition:all .4s ease;
+}
+.oven-open-stage.light-on .oven-lamp{background:#fff7d6;box-shadow:0 0 32px 16px rgba(255,204,96,.85)}
+
+.oven-skillet-sil{
+  width:82%;max-width:310px;transform-origin:50% 80%;
+  -webkit-transform:translateY(10px) scaleY(.56) scaleX(.92);
+  transform:translateY(10px) scaleY(.56) scaleX(.92);
+  transition:transform 2.1s cubic-bezier(.22,.9,.3,1),opacity .5s ease;
+  filter:drop-shadow(0 14px 18px rgba(0,0,0,.65));z-index:2;
+}
+.oven-open-stage.pan-sliding .oven-skillet-sil{-webkit-transform:translateY(76px) scale(.84);transform:translateY(76px) scale(.84);opacity:.15}
+.oven-open-stage.puff-1 .oven-skillet-sil{-webkit-transform:translateY(0) scaleY(.86) scaleX(.98);transform:translateY(0) scaleY(.86) scaleX(.98)}
+.oven-open-stage.puff-2 .oven-skillet-sil{-webkit-transform:translateY(-10px) scaleY(1.14) scaleX(1.04);transform:translateY(-10px) scaleY(1.14) scaleX(1.04)}
+
+/* Safari-safe Hinged Glass Door (uses smooth bottom-hinge scaleY + translateY so iOS WebKit NEVER clips or hides it!) */
+.oven-door{
+  position:absolute;inset:0;border-radius:8px;
+  border:10px solid #282220;
+  background:linear-gradient(135deg,rgba(255,255,255,.12),rgba(255,255,255,.01) 46%,rgba(0,0,0,.22));
+  transform-origin:bottom center;-webkit-transform-origin:bottom center;
+  -webkit-transform:scaleY(1);transform:scaleY(1);
+  transition:transform .65s cubic-bezier(.34,1.2,.64,1),opacity .45s ease;
+  pointer-events:none;z-index:6;
+}
+.oven-door::before{
+  content:"";position:absolute;top:-8px;left:18%;right:18%;height:6px;border-radius:999px;
+  background:linear-gradient(90deg,#9a8f87,#ebe2da,#9a8f87);
+}
+.oven-open-stage.door-open .oven-door{
+  -webkit-transform:scaleY(.18) translateY(8px);
+  transform:scaleY(.18) translateY(8px);
+  opacity:.85;
+}
+
+.oven-story{color:#f6efe3}
+.oven-story h2{font-family:var(--serif);font-size:clamp(1.9rem,4vw,2.75rem);line-height:1.06;margin:0 0 .6rem}
+.oven-story p{color:rgba(246,239,227,.86);font-size:.93rem;margin:0 0 .95rem;line-height:1.55}
+.kid-quotes-open{display:grid;gap:.45rem;margin-bottom:1.1rem}
+.kid-quotes-open div{padding-left:.8rem;border-left:2px solid var(--gold);font-size:.82rem;color:rgba(246,239,227,.9)}
+.kid-quotes-open em{font-family:var(--serif);font-size:1.08rem;color:var(--gold);font-style:italic}
+.oven-ctrl-row{display:flex;flex-wrap:wrap;gap:.55rem}
+.oven-btn{
+  min-height:44px;padding:.55rem 1.05rem;border-radius:999px;
+  border:1.5px solid rgba(228,190,108,.55);background:rgba(252,248,240,.1);color:#f6efe3;
+  font-size:.78rem;font-weight:700;cursor:pointer;
+}
+.oven-btn.primary{background:var(--gold);color:#231614;border-color:var(--gold)}
+
+/* Scene 8: Nativity + Open Bible (Luke 2:14) + Drifting Paper Angels */
+.candle-halo{background:radial-gradient(circle,rgba(255,196,98,.54),transparent 68%)}
+.angel-float{
+  position:absolute;pointer-events:none;z-index:11;opacity:.88;
+  filter:drop-shadow(0 0 12px rgba(255,224,142,.75));
+  animation:angelDrift 4.4s ease-in-out infinite alternate;
+}
+@keyframes angelDrift{from{transform:translateY(0) rotate(-4deg)}to{transform:translateY(-12px) rotate(4deg)}}
+.open-bible-card{
+  margin-top:.85rem;max-width:360px;
+  background:linear-gradient(90deg,#fbf5e6 0%,#f0e4ca 48%,#e3d3b4 50%,#fbf5e6 52%,#f6ecda 100%);
+  color:var(--ink);border-radius:6px;padding:.85rem 1.05rem;
+  box-shadow:0 16px 32px rgba(0,0,0,.42);
+  border-bottom:4px solid #721114;
+  text-align:center;position:relative;z-index:12;
+}
+.open-bible-card p{font-family:var(--serif);font-style:italic;font-size:1.05rem;line-height:1.38;margin:0 0 .3rem}
+.open-bible-card span{font-size:.66rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--crimson)}
+
+/* Scene 9: Christmas Tree + Wrapped Gifts + Wynnie, Hunter & Kay + Christmas Morning LP */
+.whk-book{
+  width:152px;border-radius:3px 7px 7px 3px;overflow:hidden;
+  box-shadow:-6px 0 0 #3a231c, 0 16px 28px rgba(0,0,0,.38);
+}
+.lp-wrap{position:relative;width:185px;height:185px}
+.vinyl-disc{
+  position:absolute;top:8px;right:-32px;width:168px;height:168px;border-radius:50%;
+  background:repeating-radial-gradient(circle at center,#181515 0 3px,#262222 3px 6px);
+  box-shadow:0 12px 24px rgba(0,0,0,.35);transition:transform .5s cubic-bezier(.34,1.4,.64,1);
+}
+.vinyl-disc::after{content:"";position:absolute;inset:36%;border-radius:50%;background:var(--crimson);border:4px solid var(--gold)}
+.sil-obj:hover .vinyl-disc{transform:translateX(14px) rotate(32deg)}
+.lp-sleeve-img{position:relative;z-index:2;width:185px;height:185px;object-fit:cover;border-radius:3px}
+
+/* Scene 10: Joyful Finale — "Yeah, you did Christmas Morning!" */
+.finale-stage{
+  text-align:center;color:#f6efe3;padding:2.5rem 1.25rem;position:relative;
+}
+.finale-stage h2{
+  font-family:var(--serif);font-size:clamp(2.4rem,6vw,4rem);
+  line-height:1.05;margin:.5rem 0 .7rem;color:var(--gold);
+  text-shadow:0 8px 24px rgba(0,0,0,.4);
+}
+.finale-stage p{max-width:48ch;margin:0 auto 1.4rem;color:rgba(246,239,227,.9);font-size:1.02rem}
+.confetti-burst{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.conf-piece{
+  position:absolute;top:50%;left:50%;width:10px;height:10px;border-radius:2px;
+  opacity:0;
+}
+.finale-active .conf-piece{animation:confBurst 1.8s cubic-bezier(.15,.85,.35,1) forwards}
+@keyframes confBurst{
+  0%{opacity:1;transform:translate(0,0) rotate(0deg) scale(.6)}
+  100%{opacity:0;transform:translate(var(--tx),var(--ty)) rotate(var(--rot)) scale(1.1)}
+}
+
+/* SCOUT Journal Open-Spread Recipe Modal */
+.modal-bg{position:fixed;inset:0;z-index:100;background:rgba(14,8,8,.84);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:1rem}
+.modal-bg.is-open{display:flex}
+.scout-spread{
+  background:linear-gradient(90deg,#f9f3e3 0%,#f5ebd4 48.5%,#d9cbb0 50%,#f9f3e3 51.5%,#f4ead3 100%);
+  color:var(--ink);max-width:860px;width:100%;max-height:90vh;overflow:auto;
+  border-radius:10px;padding:1.6rem 1.8rem;
+  box-shadow:0 30px 80px rgba(0,0,0,.55),inset 0 0 0 8px #33251e;
+  position:relative;
+}
+.spread-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;margin-top:.8rem}
+.spread-page{
+  background-image:radial-gradient(rgba(114,17,20,.14) 1px,transparent 1px);
+  background-size:18px 18px;padding:.5rem .4rem;
+}
+.spread-page h4{font-family:var(--serif);font-size:1.55rem;margin:0 0 .5rem;color:var(--crimson-deep)}
+.spread-page ul,.spread-page ol{margin:0 0 .8rem;padding-left:1.2rem;font-size:.88rem;line-height:1.55}
+
+/* Waitlist + Quiet Footer */
+.waitlist-band{position:relative;z-index:10;background:rgba(24,9,9,.94);color:#f6efe3;padding:3.2rem 1.25rem;text-align:center;border-top:1px solid rgba(228,190,108,.22)}
+.waitlist-inner{max-width:560px;margin:0 auto}
+.waitlist-inner h2{font-family:var(--serif);font-size:clamp(1.9rem,4.5vw,2.75rem);margin:0 0 .5rem}
+.waitlist-inner p{opacity:.86;margin:0 0 1.3rem;font-size:.94rem}
+.kit-form{display:flex;gap:.55rem;flex-wrap:wrap;justify-content:center}
+.kit-form input{flex:1;min-width:220px;min-height:48px;padding:.65rem 1.05rem;border-radius:999px;border:1px solid rgba(246,239,227,.32);background:rgba(246,239,227,.08);color:#f6efe3;font:inherit}
+.kit-form button{min-height:48px;padding:.65rem 1.4rem;border-radius:999px;border:0;background:var(--paper);color:var(--crimson-deep);font:inherit;font-weight:700;cursor:pointer}
+.kit-msg{margin:.85rem 0 0;font-size:.88rem;color:var(--gold);min-height:1.2em}
+
+.quiet-work{position:relative;z-index:10;background:#f5ecdc;color:var(--ink);padding:2.4rem 1.25rem 2rem}
+.quiet-wrap{max-width:920px;margin:0 auto}
+.quiet-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid rgba(35,22,20,.14);padding-bottom:.5rem;margin-bottom:1rem}
+.quiet-head h3{font-family:var(--serif);font-size:1.5rem;margin:0}
+.quiet-head span{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--ink-soft)}
+.quiet-grid{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.quiet-card{display:flex;align-items:center;gap:.9rem;padding:.75rem .9rem;text-decoration:none;border-radius:8px}
+.quiet-card img{width:56px;height:56px;object-fit:cover;border-radius:6px;flex:none}
+.quiet-card strong{display:block;font-family:var(--serif);font-size:1.12rem}
+.quiet-card span{display:block;font-size:.8rem;color:var(--ink-soft)}
+.ftc{text-align:center;font-size:.75rem;color:var(--ink-soft);margin:1.3rem auto 0;max-width:760px}
+
+footer{position:relative;z-index:10;background:#160808;color:#f6efe3;padding:1.8rem 1.25rem 4.2rem;text-align:center;font-size:.8rem}
+footer a{opacity:.8;margin:0 .6rem;text-decoration:none}
+
+/* ============================================================
+   MOBILE RESPONSIVE (ROCK-SOLID 390px iPHONE SAFARI!)
+   ============================================================ */
+@media (max-width:860px){
+  .topbar{flex-direction:column;gap:.35rem;padding:.65rem .9rem}
+  .topbar nav{gap:.85rem}
+  .scenes{gap:clamp(300px, 44vh, 460px)}
+  .scene{grid-template-columns:44px 1fr;gap:.5rem}
+  /* CRITICAL MOBILE SAFARI FIX: Full-width oven & finale NEVER squish into 44px column! */
+  .scene.scene-full{grid-template-columns:1fr !important;padding:0 .25rem}
+  .scene-node{grid-column:1;grid-row:1;align-self:start;margin-top:1rem}
+  .scene-left .open-scene,.scene-right .open-scene{grid-column:2;grid-row:1}
+  .scene-left .scene-whisper,.scene-right .scene-whisper{display:none}
+  .oven-open-stage,.quiet-grid,.spread-grid{grid-template-columns:1fr;gap:1.35rem}
+  .oven-window{height:215px}
+  .traveler{width:54px;height:66px;margin-left:-27px;margin-top:-33px}
+  .hud-pills{right:10px;bottom:10px}
+  .hud-pill{font-size:.63rem;padding:.38rem .7rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .traveler img,.paper-steam path,.flake,.angel-float{animation:none}
+  .scene{opacity:1;transform:none}
+}
+</style>
 </head>
-<body class="listen-page shop-page">
+<body>
+
+<!-- Lush Time-of-Day Ambiance Layers -->
+<div class="ambiance-bg" aria-hidden="true"></div>
+<div class="ambiance-layer amb-night-tea is-on" data-amb="night-tea"></div>
+<div class="ambiance-layer amb-night-scout" data-amb="night-scout"></div>
+<div class="ambiance-layer amb-pre-dawn" data-amb="pre-dawn"></div>
+<div class="ambiance-layer amb-dawn-coffee" data-amb="dawn-coffee"></div>
+<div class="ambiance-layer amb-stairs" data-amb="stairs"></div>
+<div class="ambiance-layer amb-morning-prep" data-amb="morning-prep"></div>
+<div class="ambiance-layer amb-oven-glow" data-amb="oven-glow"></div>
+<div class="ambiance-layer amb-table-sun" data-amb="table-sun"></div>
+<div class="ambiance-layer amb-nativity-candle" data-amb="nativity-candle"></div>
+<div class="ambiance-layer amb-gifts-tree" data-amb="gifts-tree"></div>
+<div class="ambiance-layer amb-finale" data-amb="finale"></div>
+<div class="paper-grain" aria-hidden="true"></div>
+
+<!-- Lightweight Drifting Snowflakes -->
+<div class="snow-layer" id="snowLayer" aria-hidden="true"></div>
+
 <header class="topbar">
-  <a class="brand" href="../">Chase Arrington</a>
+  <a class="brand" href="https://chasearrington.com/">Chase Arrington</a>
   <nav aria-label="Main">
-    <a href="../#music">Music</a>
-    <a href="../#video">Video</a>
-    <a href="./">Shop</a>
-    <a href="#newsletter">Newsletter</a>
-    <a href="../#contact">Contact</a>
+    <a href="https://chasearrington.com/#music">Music</a>
+    <a href="https://chasearrington.com/#video">Video</a>
+    <a href="#roadmap" class="is-active">Shop</a>
+    <a href="#waitlist">Newsletter</a>
+    <a href="https://chasearrington.com/#contact">Contact</a>
   </nav>
 </header>
 
-<section class="shop-hero">
-  <img src="../assets/shop/christmas-morning-wordmark.webp" alt="Christmas Morning">
-  <p class="shop-hero-kicker">Shop</p>
-  <h1>Favorite things</h1>
-  <p>Things I use, a few downloads, and ways to work together.</p>
-</section>
+<!-- Floating Sound Toggle + Live Clock Pill -->
+<div class="hud-pills">
+  <button type="button" class="hud-pill sound-btn" id="soundToggle" aria-pressed="true">🔊 Sound On</button>
+  <div class="hud-pill" id="clockPill" aria-live="polite">
+    <span class="clock-dot"></span>
+    <span id="clockLabel">11:00 PM · Darjeeling Tea</span>
+  </div>
+</div>
 
-<main class="shop-main shop-visual">
-  <section class="shop-block" aria-labelledby="things-heading">
-    <h2 id="things-heading">Favorite things</h2>
-    <div class="shop-grid shop-grid-fav">
-      <a class="shop-card" href="https://www.yeti.com/drinkware/coffee-tea/mugs" target="_blank" rel="noopener">
-        <span class="shop-photo"><img src="../assets/shop/yeti-mug.jpg" alt="Black Yeti Rambler mug"></span>
-        <span class="shop-meta">
-          <strong>Yeti mugs</strong>
-          <span>Insulated Rambler mugs. Yeti ships the order.</span>
-          <em>Shop</em>
-        </span>
-      </a>
-      <a class="shop-card" href="https://us.dingbats-notebooks.com/?ref=Chase" target="_blank" rel="noopener sponsored">
-        <span class="shop-photo"><img src="../assets/shop/dingbats.jpg" alt="Dingbats journals"></span>
-        <span class="shop-meta">
-          <strong>Dingbats journals</strong>
-          <span>Grid notebooks. Dingbats ships the order.</span>
-          <em>Shop</em>
-        </span>
-      </a>
-      <a class="shop-card" href="https://conwaystewart.com/en-us/products/churchill-tortoiseshell" target="_blank" rel="noopener">
-        <span class="shop-photo"><img src="../assets/shop/churchill-pen.jpg" alt="Conway Stewart Churchill Tortoiseshell fountain pen"></span>
-        <span class="shop-meta">
-          <strong>Churchill Tortoiseshell pen</strong>
-          <span>Conway Stewart fountain pen. Conway Stewart ships the order.</span>
-          <em>Shop</em>
-        </span>
-      </a>
-      <a class="shop-card" href="https://open.spotify.com/playlist/0vayy360nHGmo5jhF0isiP" target="_blank" rel="noopener noreferrer">
-        <span class="shop-photo"><img src="../assets/sleeve-front.jpg" alt="Christmas Morning album cover by Chase Arrington"></span>
-        <span class="shop-meta">
-          <strong>Christmas Morning playlist</strong>
-          <span>My Christmas Morning songs mixed in with some of the best Christmas music, on Spotify.</span>
-          <em>Listen on Spotify</em>
-        </span>
-      </a>
-    </div>
-  </section>
+<section class="hero">
+  <!-- Festive Borderless Pine & Holly Corner Accents -->
+  <svg class="festive-corner" style="left:-14px;top:-10px;width:150px" viewBox="0 0 160 120" aria-hidden="true">
+    <path d="M0 10 C40 24, 95 20, 148 56 C106 54, 66 56, 20 82 Z" fill="#2b4a2b"/>
+    <path d="M0 28 C34 44, 78 52, 118 86 C76 76, 44 74, 6 98 Z" fill="#1e381f"/>
+    <circle cx="52" cy="48" r="7" fill="#a81b1e"/><circle cx="64" cy="42" r="6" fill="#c92327"/><circle cx="60" cy="56" r="6" fill="#8c1518"/>
+  </svg>
+  <svg class="festive-corner" style="right:-14px;top:-10px;width:150px;transform:scaleX(-1)" viewBox="0 0 160 120" aria-hidden="true">
+    <path d="M0 10 C40 24, 95 20, 148 56 C106 54, 66 56, 20 82 Z" fill="#2b4a2b"/>
+    <path d="M0 28 C34 44, 78 52, 118 86 C76 76, 44 74, 6 98 Z" fill="#1e381f"/>
+    <circle cx="52" cy="48" r="7" fill="#a81b1e"/><circle cx="64" cy="42" r="6" fill="#c92327"/><circle cx="60" cy="56" r="6" fill="#8c1518"/>
+  </svg>
 
-
-  <section class="shop-block" aria-labelledby="preorder-heading">
-    <h2 id="preorder-heading">Pre-order</h2>
-    <a class="shop-card shop-card-wide" href="mailto:chase@chasearrington.com?subject=Scout%20Journal%20pre-order">
-      <span class="shop-photo shop-photo-scout"><img src="../assets/shop/scout-journal.jpg" alt="Scout pocket field journal, closed cover and open pages"></span>
-      <span class="shop-meta">
-        <strong>Scout notebook</strong>
-        <span>A pocket field journal for thoughts worth writing down. Reserve a place by email. No payment today.</span>
-        <em>Pre-order</em>
-      </span>
-    </a>
-  </section>
-
-  <section class="shop-block" aria-labelledby="digital-heading">
-    <h2 id="digital-heading">Digital downloads</h2>
-    <div class="shop-grid shop-grid-2">
-      <div class="shop-card is-soon">
-        <span class="shop-photo shop-photo-book"><img src="../assets/shop/booklet-guide.jpg" alt="Studio field guide shown as an open booklet"></span>
-        <span class="shop-meta">
-          <strong>Studio field guide</strong>
-          <span>A PDF of how the record was planned. Still a working draft, so it is not for sale yet.</span>
-          <em>Soon</em>
-        </span>
-      </div>
-      <div class="shop-card is-soon">
-        <span class="shop-photo shop-photo-book"><img src="../assets/shop/booklet-brief.jpg" alt="Creative brief shown as an open booklet"></span>
-        <span class="shop-meta">
-          <strong>Creative brief</strong>
-          <span>The musical direction and production notes. Still a band working draft, so it is not for sale yet.</span>
-          <em>Soon</em>
-        </span>
-      </div>
-    </div>
-  </section>
-
-  <section class="shop-block" aria-labelledby="corp-heading">
-    <h2 id="corp-heading">Corporate</h2>
-    <div class="shop-grid shop-grid-2">
-      <a class="shop-card" href="mailto:chase@chasearrington.com?subject=Grow%20business%20with%20Arrington%20Group">
-        <span class="shop-photo shop-photo-wide"><img src="../assets/shop/arrington-workbook.png" alt="Arrington Group Business Workbook cover"></span>
-        <span class="shop-meta">
-          <strong>Grow business with Arrington Group</strong>
-          <span>Write to talk about growing the business.</span>
-          <em>Contact</em>
-        </span>
-      </a>
-      <a class="shop-card" href="mailto:chase@chasearrington.com?subject=Dale%20Carnegie%20academy%20leadership%20training">
-        <span class="shop-photo"><img src="../assets/shop/dale-carnegie.jpg" alt="Dale Carnegie academy leadership training"></span>
-        <span class="shop-meta">
-          <strong>Dale Carnegie academy leadership training</strong>
-          <span>Leadership training I can sell. Write to ask about it.</span>
-          <em>Contact</em>
-        </span>
-      </a>
-    </div>
-  </section>
-
-  <p class="shop-note">Some links are affiliate links. If you buy through them, I may earn a commission. The Dingbats link is one of those.</p>
-  <p class="shop-listen"><a href="../listen/">Listen to Christmas Morning</a></p>
-  <p class="listen-back"><a href="../">Back to the site</a></p>
-</main>
-
-<section class="news" id="newsletter">
-  <div class="news-inner">
-    <p class="eyebrow">Newsletter</p>
-    <h2>Stay in touch</h2>
-    <p class="sub">New music, studio videos, and the occasional note from me. No spam.</p>
-    <form class="news-form" id="newsForm" method="post" novalidate>
-      <label class="sr" for="newsEmail">Email address</label>
-      <input type="email" id="newsEmail" name="email_address" placeholder="you@example.com" autocomplete="email" required>
-      <button type="submit" id="newsBtn">Newsletter signup</button>
-    </form>
-    <p class="news-msg" id="newsMsg" role="status" aria-live="polite" hidden></p>
+  <div class="hero-inner">
+    <div class="hero-kicker">Christmas Morning · Cutout Storybook Shop</div>
+    <img class="hero-wordmark" src="./assets/christmas-morning-wordmark.webp" alt="Christmas Morning">
+    <h1>Walk through Christmas morning.</h1>
+    <p>Scroll from 11 PM tea to the Nativity and Christmas tree. Tap anywhere to wake the cozy sound effects—and click any cutout to unfold its note &amp; link.</p>
+    <div class="hero-hint">✦ Tap for Sound · Scroll the trail · Click any cutout</div>
   </div>
 </section>
 
-<script src="../script.js"></script>
+<main class="roadmap-stage" id="roadmap">
+  <div class="road-svg-wrap" aria-hidden="true">
+    <svg id="roadSvg" preserveAspectRatio="none">
+      <path id="roadStitchBg" d=""/>
+      <path id="roadStitchProg" d=""/>
+    </svg>
+  </div>
+
+  <!-- Chase Silhouette Traveler (respectfully takes hat off at the Nativity!) -->
+  <div class="traveler" id="traveler" aria-label="Chase Arrington traveler">
+    <div class="hat-off-icon" aria-hidden="true">🎩 Hat off</div>
+    <div class="traveler-flip">
+      <img class="chase-face" src="./assets/silhouettes/chase-sil.png" alt="Chase Arrington silhouette">
+    </div>
+  </div>
+
+  <div class="scenes" id="scenesList">
+
+    <!-- 1. 11:00 PM — DARJEELING TEA -->
+    <article class="scene scene-left" data-side="left" data-mood="night-tea" data-light="dark" data-clock="11:00 PM · Darjeeling Tea">
+      <div class="open-scene" id="teaScene" data-scene>
+        <div class="scene-label"><span class="line"></span>11:00 PM · Darjeeling Tea</div>
+        <button type="button" class="micro-pill" id="btnLamp">Click Lamp</button>
+        <div class="cutout-stage">
+          <div class="ambient-halo tea-halo"></div>
+          <svg class="paper-steam" style="left:45%;top:4%;width:70px;height:90px" viewBox="0 0 70 90">
+            <path d="M22 80 C12 58, 32 42, 22 14"/><path d="M44 80 C54 56, 34 38, 46 10"/>
+          </svg>
+          <button type="button" class="sil-obj tea-mug-sil" style="width:min(310px,78%);transform:rotate(-2deg);--hover-rot:2deg" aria-label="Darjeeling Tea"
+            data-sfx="clink"
+            data-pop-title="Darjeeling Tea"
+            data-pop-tag="11:00 PM · Wind Down"
+            data-pop-note="Don't stay out too late. Wrap up by eleven, click the bedside lamp down low, and wind down with a hot cup of Darjeeling tea."
+            data-pop-cta="Shop Darjeeling Tea →"
+            data-pop-href="https://www.amazon.com/s?k=Darjeeling+loose+leaf+tea&utm_source=chasearrington&utm_medium=shop&utm_campaign=christmas_morning_storybook&utm_content=darjeeling_tea"
+            data-track="darjeeling_tea">
+            <img src="./assets/silhouettes/tea-sil.png" alt="Stoneware mug of Darjeeling tea">
+            <span class="pin-dot" style="right:16%;top:22%">+</span>
+          </button>
+        </div>
+        <div class="scene-popup" role="dialog" aria-label="Item note"></div>
+      </div>
+      <div class="scene-node" aria-hidden="true"></div>
+      <div class="scene-whisper">“In peace I will both lie down and sleep.”<small>Psalm 4:8</small></div>
+    </article>
+
+    <!-- 2. 11:15 PM — WRITE IN THE SCOUT JOURNAL + FULL-SIZE SMOOTHERPRO BRASS PEN -->
+    <article class="scene scene-right" data-side="right" data-mood="night-scout" data-light="dark" data-clock="11:15 PM · SCOUT Journal">
+      <div class="scene-whisper">Write down your thoughts in the SCOUT Journal before turning out the light.<small>Paper &amp; Brass Pen</small></div>
+      <div class="scene-node" aria-hidden="true"></div>
+      <div class="open-scene" id="scoutScene" data-scene>
+        <div class="scene-label"><span class="line"></span>11:15 PM · Write in SCOUT Journal</div>
+        <button type="button" class="micro-pill" id="btnWriteAgain">Write Again</button>
+        <div class="cutout-stage scout-stage">
+          <!-- Prominent Open SCOUT Journal right in center! -->
+          <button type="button" class="sil-obj" style="width:min(275px,72%);transform:rotate(-3deg);--hover-rot:1deg;z-index:7" aria-label="SCOUT Pocket Field Journal"
+            data-sfx="paper"
+            data-pop-title="SCOUT Pocket Field Journal"
+            data-pop-tag="Original · Email Waitlist"
+            data-pop-note="A pocket field journal for thoughts worth writing down before bed. Reserve a place by email — no payment today."
+            data-pop-cta="Reserve by Email ↓"
+            data-pop-href="#waitlist"
+            data-pop-same="true"
+            data-track="scout_journal_waitlist">
+            <img src="./assets/silhouettes/scout-sil.png" alt="SCOUT pocket field journal open">
+            <span class="pin-dot" style="left:8%;top:12%">+</span>
+          </button>
+
+          <!-- Animated Handwritten Ink Stroke gliding across the SCOUT Journal -->
+          <svg class="ink-stroke-svg" viewBox="0 0 240 90" aria-hidden="true">
+            <path class="ink-path" d="M26 52 C42 32, 54 64, 72 46 C86 32, 98 60, 118 44 C136 30, 148 58, 170 42 C186 32, 198 48, 214 38"/>
+            <path class="ink-path" d="M38 68 C68 62, 114 70, 184 62" style="transition-delay:.5s"/>
+          </svg>
+
+          <!-- Full-Size SMOOTHERPRO Brass Bolt Action Pen (RG335) — complete clip to tip! -->
+          <button type="button" class="sil-obj sil-abs brass-pen-obj" style="--hover-rot:-8deg" aria-label="SMOOTHERPRO Brass Bolt Action Pen"
+            data-sfx="clink"
+            data-pop-title="SMOOTHERPRO Brass Bolt Action Pen (RG335)"
+            data-pop-tag="Everyday Carry · Brass"
+            data-pop-note="Solid machined brass bolt-action pen with satisfying weight and click. Also love the Conway Stewart Churchill fountain pen for slower mornings."
+            data-pop-cta="Buy on Amazon →"
+            data-pop-href="https://www.amazon.com/dp/B09KH2X2YZ"
+            data-pop-extra-cta="Churchill Fountain Pen →"
+            data-pop-extra-href="https://conwaystewart.com/en-us/products/churchill-tortoiseshell?utm_source=chasearrington&utm_medium=shop&utm_campaign=christmas_morning_storybook&utm_content=churchill_pen"
+            data-track="smootherpro_brass_pen">
+            <img src="./assets/silhouettes/brass-pen-sil.png" alt="Full-length SMOOTHERPRO solid brass bolt action pen from clip to tip">
+            <span class="pin-dot" style="right:10%;top:-14px">+</span>
+          </button>
+
+          <!-- Dingbats Journal tucked cleanly nearby -->
+          <button type="button" class="sil-obj sil-abs" style="right:2%;top:4%;width:128px;transform:rotate(9deg);--hover-rot:4deg;z-index:6" aria-label="Dingbats Grid Journals"
+            data-sfx="paper"
+            data-pop-title="Dingbats Grid Journals"
+            data-pop-tag="Desk · Affiliate"
+            data-pop-note="Thick cream grid pages that handle fountain pen ink without bleeding through."
+            data-pop-cta="Buy at Dingbats →"
+            data-pop-href="https://us.dingbats-notebooks.com/?ref=Chase&utm_source=chasearrington&utm_medium=shop&utm_campaign=christmas_morning_storybook&utm_content=dingbats_journal"
+            data-track="dingbats_journal">
+            <img src="./assets/silhouettes/dingbats-sil.png" alt="Dingbats grid journal">
+            <span class="pin-dot" style="right:4px;top:4px">+</span>
+          </button>
+        </div>
+        <div class="scene-popup" role="dialog" aria-label="Item note"></div>
+      </div>
+    </article>
+
+    <!-- 3. 6:00 AM — MORNING WATER WITH FRESH LEMON -->
+    <article class="scene scene-left" data-side="left" data-mood="pre-dawn" data-light="dark" data-clock="6:00 AM · Lemon Water">
+      <div class="open-scene" data-scene>
+        <div class="scene-label"><span class="line"></span>6:00 AM · Set Your Intention</div>
+        <div class="cutout-stage">
+          <div class="ambient-halo" style="background:radial-gradient(circle,rgba(255,214,148,.5),transparent 68%)"></div>
+          <button type="button" class="sil-obj" style="width:min(235px,62%);transform:rotate(1.5deg);--hover-rot:-2deg" aria-label="Morning glass of water with fresh lemon"
+            data-sfx="clink"
+            data-pop-title="Before the Kids Wake Up"
+            data-pop-tag="6:00 AM · Lemon in Your Water"
+            data-pop-note="Wake before the kids, set your intention, lemon in your water. “Commit your work to the Lord, and your plans will be established.” — Proverbs 16:3"
+            data-pop-cta="Walk to Coffee ↓"
+            data-pop-href="#scene-coffee"
+            data-pop-same="true"
+            data-track="morning_lemon_water">
+            <img src="./assets/silhouettes/water-lemon-sil.png" alt="Clear glass of water with fresh yellow lemon slice inside">
+            <span class="pin-dot" style="right:-6px;top:36%">+</span>
+          </button>
+        </div>
+        <div class="scene-popup" role="dialog" aria-label="Item note"></div>
+      </div>
+      <div class="scene-node" aria-hidden="true"></div>
+      <div class="scene-whisper">Wake before the kids, set your intention, lemon in your water.<small>Pre-Dawn Horizon</small></div>
+    </article>
+
+    <!-- 4. 6:15 AM — FRENCH PRESS & YETI -->
+    <article class="scene scene-right" id="scene-coffee" data-side="right" data-mood="dawn-coffee" data-light="light" data-clock="6:15 AM · Morning Coffee">
+      <div class="scene-whisper">Four minutes on the press. Hot past eight in the Yeti.<small>Morning Coffee</small></div>
+      <div class="scene-node" aria-hidden="true"></div>
+      <div class="open-scene" data-scene>
+        <div class="scene-label"><span class="line"></span>6:15 AM · French Press &amp; Yeti</div>
+        <div class="cutout-stage" style="min-height:360px">
+          <svg class="paper-steam" style="left:28%;top:2%;width:64px;height:80px" viewBox="0 0 70 90">
+            <path style="stroke:rgba(114,17,20,.38)" d="M22 80 C12 58, 32 42, 22 14"/><path style="stroke:rgba(114,17,20,.38)" d="M44 80 C54 56, 34 38, 46 10"/>
+          </svg>
+          <button type="button" class="sil-obj sil-abs" style="left:6%;top:8%;width:210px;transform:rotate(-3deg);--hover-rot:2deg" aria-label="French Press"
+            data-sfx="pour"
+            data-pop-title="Glass &amp; Steel French Press"
+            data-pop-tag="6:15 AM · Morning Ritual"
+            data-pop-note="Coarse grounds, hot water, slow press. Unhurried coffee with zero pods."
+            data-pop-cta="Shop French Press →"
+            data-pop-href="https://www.amazon.com/s?k=stainless+steel+glass+French+press+coffee+maker&utm_source=chasearrington&utm_medium=shop&utm_campaign=christmas_morning_storybook&utm_content=french_press"
+            data-track="french_press">
+            <img src="./assets/silhouettes/frenchpress-sil.png" alt="Glass and steel French press">
+            <span class="pin-dot" style="right:14px;top:24%">+</span>
+          </button>
+
+          <button type="button" class="sil-obj sil-abs" style="right:6%;bottom:8%;width:185px;transform:rotate(5deg);--hover-rot:-3deg" aria-label="Yeti Rambler Mug"
+            data-sfx="clink"
+            data-pop-title="Yeti Rambler Mug"
+            data-pop-tag="Daily Carry"
+            data-pop-note="Keeps 6 AM coffee hot through wrapping paper and Dutch Baby prep."
+            data-pop-cta="Buy at Yeti →"
+            data-pop-href="https://www.yeti.com/drinkware/coffee-tea/mugs?utm_source=chasearrington&utm_medium=shop&utm_campaign=christmas_morning_storybook&utm_content=yeti_mug"
+            data-track="yeti_mug">
+            <img src="./assets/silhouettes/yeti-sil.png" alt="Black Yeti Rambler mug">
+            <span class="pin-dot" style="left:8px;top:16%">+</span>
+          </button>
+        </div>
+        <div class="scene-popup" role="dialog" aria-label="Item note"></div>
+      </div>
+    </article>
+
+    <!-- 5. 6:50 AM — KIDS RUNNING DOWN THE STAIRS! -->
+    <article class="scene scene-left" id="stairsScene" data-side="left" data-mood="stairs" data-light="light" data-clock="6:50 AM · Down the Stairs!">
+      <div class="open-scene" data-scene>
+        <div class="scene-label"><span class="line"></span>6:50 AM · The House Wakes Up</div>
+        <button type="button" class="micro-pill" id="btnSteps">Replay Footsteps</button>
+        <div class="stairs-stage">
+          <div class="step-prints">
+            <div class="step-row"><div class="step-bar"></div><span class="step-tag">thump-thump…</span></div>
+            <div class="step-row"><div class="step-bar"></div><span class="step-tag">“It’s Christmas!!”</span></div>
+            <div class="step-row"><div class="step-bar"></div><span class="step-tag">three pairs of feet</span></div>
+            <div class="step-row"><div class="step-bar"></div><span class="step-tag">straight into the kitchen →</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="scene-node" aria-hidden="true"></div>
+      <div class="scene-whisper">And just like that, the quiet morning turns into laughter running down the stairs.<small>6:50 AM Rush</small></div>
+    </article>
+
+    <!-- 6. 7:00 AM — EGGS & DUTCH BABY PREP -->
+    <article class="scene scene-right" data-side="right" data-mood="morning-prep" data-light="light" data-clock="7:00 AM · Eggs & Batter">
+      <div class="scene-whisper">Make eggs for yourself first, then blend 8–12 eggs while the butter melts at 425°F.<small>Kitchen Prep</small></div>
+      <div class="scene-node" aria-hidden="true"></div>
+      <div class="open-scene" data-scene>
+        <div class="scene-label"><span class="line"></span>7:00 AM · Eggs &amp; Dutch Baby Prep</div>
+        <div class="cutout-stage">
+          <button type="button" class="sil-obj" style="width:min(390px,92%);transform:rotate(-1deg);--hover-rot:1deg" aria-label="Dutch Baby Prep"
+            data-sfx="paper"
+            data-pop-title="Eggs First, Then Dutch Baby Prep"
+            data-pop-tag="7:00 AM · Blender On"
+            data-pop-note="Make eggs for yourself first, then blend 8–12 eggs, 1 cup flour, 1 cup milk, and ~1 tsp vanilla. Preheat a deep-dish cast-iron skillet at 425–450°F with ½ to 1 whole stick of butter."
+            data-pop-cta="Open Recipe in SCOUT Journal"
+            data-pop-href="./dutch-baby-recipe.pdf"
+            data-pop-modal="true"
+            data-track="dutch_baby_prep_scout">
+            <img src="./assets/silhouettes/prep-fade.png" alt="Eggs, butter, flour and whisk on kitchen counter">
+            <span class="pin-dot" style="left:48%;top:46%">+</span>
+          </button>
+        </div>
+        <div class="scene-popup" role="dialog" aria-label="Item note"></div>
+      </div>
+    </article>
+
+    <!-- 7. 7:25 AM — MOBILE-SAFARI-FIXED HERO OVEN BEAT -->
+    <article class="scene scene-full" id="oven-beat" data-side="center" data-mood="oven-glow" data-light="dark" data-clock="7:25 AM · Watching It Rise">
+      <div class="oven-open-stage" id="ovenInner">
+        <div class="oven-silhouette" aria-label="Interactive vintage oven">
+          <div class="oven-bar">
+            <div class="oven-knobs" aria-hidden="true"><span></span><span></span><span></span></div>
+            <span style="font-size:.66rem;letter-spacing:.12em;color:rgba(246,239,227,.72);font-weight:700">425°F · BAKE</span>
+            <span class="oven-clock" id="ovenClock">00:00</span>
+          </div>
+          <div class="oven-window">
+            <div class="oven-cavity">
+              <div class="oven-lamp" aria-hidden="true"></div>
+              <img class="oven-skillet-sil" src="./assets/silhouettes/skillet-sil.png" alt="Golden Dutch Baby rising inside cast-iron skillet">
+            </div>
+            <div class="oven-door" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="oven-story">
+          <div class="scene-label" style="color:var(--gold)"><span class="line"></span>7:25 AM · By the Oven</div>
+          <h2>By the oven, watching it rise.</h2>
+          <p>Open the door, slide the sizzling buttered skillet in, flip the oven light on, set the timer for <strong>18 minutes</strong>, and watch closely from <strong>18 to 20–21</strong> as it climbs—Chase and his three girls on the kitchen floor, Ruby right in his lap.</p>
+          <div class="kid-quotes-open">
+            <div><em>“This is my favorite breakfast”</em> — Daisy, age 3</div>
+            <div><em>“Mmmm Dutch babies!!!!”</em> — Emma, age 6</div>
+            <div><em>“Ba baby dah baby peeeeeze”</em> — Ruby, age 1</div>
+          </div>
+          <div class="oven-ctrl-row">
+            <button type="button" class="oven-btn primary" id="btnOvenPlay">▶ Watch It Rise</button>
+            <button type="button" class="oven-btn" id="btnOvenDoor">Open Oven</button>
+            <button type="button" class="oven-btn" id="btnOvenLight">Oven Light</button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 8. 7:45 AM — TOGETHERNESS AROUND THE TABLE + RECIPE INSIDE SCOUT JOURNAL -->
+    <article class="scene scene-left" data-side="left" data-mood="table-sun" data-light="light" data-clock="7:45 AM · Around the Table">
+      <div class="open-scene" data-scene>
+        <div class="scene-label"><span class="line"></span>7:45 AM · Togetherness Around the Table</div>
+        <div class="cutout-stage" style="min-height:360px">
+          <button type="button" class="sil-obj" style="width:min(395px,92%);transform:rotate(1deg);--hover-rot:-1deg" aria-label="Plated Dutch Baby and SCOUT Journal Recipe"
+            data-sfx="sugar"
+            data-pop-title="Dutch Baby — In the SCOUT Journal"
+            data-pop-tag="7:45 AM · Lemon, Powdered Sugar &amp; Table"
+            data-pop-note="Everyone gathered around the table with fresh-squeezed lemon juice, powdered sugar, and syrup. Open the recipe right on the pages of the SCOUT Journal or download the 2-page PDF."
+            data-pop-cta="Open on SCOUT Pages"
+            data-pop-modal-primary="true"
+            data-pop-extra-cta="Download PDF →"
+            data-pop-extra-href="./dutch-baby-recipe.pdf"
+            data-track="dutch_baby_recipe_scout">
+            <img src="./assets/silhouettes/plated-fade.png" alt="Golden Dutch Baby with fresh lemon and powdered sugar">
+            <span class="pin-dot" style="left:46%;top:42%">+</span>
+          </button>
+        </div>
+        <div class="scene-popup" role="dialog" aria-label="Item note"></div>
+      </div>
+      <div class="scene-node" aria-hidden="true"></div>
+      <div class="scene-whisper">Everyone around the table—fresh lemon, powdered sugar, syrup, and laughter.<small>Click to open inside the SCOUT Journal</small></div>
+    </article>
+
+    <!-- 9. 8:15 AM — THE NATIVITY (JESUS FIRST! OPEN BIBLE LUKE 2:14 + ANGELS + HAT OFF!) -->
+    <article class="scene scene-right" id="nativityScene" data-side="right" data-mood="nativity-candle" data-light="dark" data-clock="8:15 AM · The Nativity" data-hat-off="true">
+      <div class="scene-whisper">Jesus first. Hat off, Bible open, anchoring the whole morning in Christ.<small>Luke 2:14</small></div>
+      <div class="scene-node" aria-hidden="true"></div>
+      <div class="open-scene" data-scene>
+        <div class="scene-label"><span class="line"></span>8:15 AM · The Nativity</div>
+        <div class="cutout-stage" style="min-height:360px">
+          <div class="ambient-halo candle-halo"></div>
+          <!-- Glowing Paper-Cutout Angels drifting around the Nativity -->
+          <svg class="angel-float" style="left:4%;top:6%;width:66px" viewBox="0 0 80 80" aria-hidden="true">
+            <ellipse cx="40" cy="14" rx="10" ry="3.5" fill="none" stroke="#ffe5a0" stroke-width="2"/>
+            <circle cx="40" cy="24" r="7" fill="#fcf5e3"/>
+            <path d="M33 34 C12 24, 6 42, 26 48 Z" fill="#f7e7c2" opacity=".9"/>
+            <path d="M47 34 C68 24, 74 42, 54 48 Z" fill="#f7e7c2" opacity=".9"/>
+            <path d="M32 32 L48 32 L54 68 L26 68 Z" fill="#fcf5e3"/>
+          </svg>
+          <svg class="angel-float" style="right:4%;top:10%;width:58px;animation-delay:1.2s" viewBox="0 0 80 80" aria-hidden="true">
+            <ellipse cx="40" cy="14" rx="10" ry="3.5" fill="none" stroke="#ffe5a0" stroke-width="2"/>
+            <circle cx="40" cy="24" r="7" fill="#fcf5e3"/>
+            <path d="M33 34 C12 24, 6 42, 26 48 Z" fill="#f7e7c2" opacity=".9"/>
+            <path d="M47 34 C68 24, 74 42, 54 48 Z" fill="#f7e7c2" opacity=".9"/>
+            <path d="M32 32 L48 32 L54 68 L26 68 Z" fill="#fcf5e3"/>
+          </svg>
+
+          <button type="button" class="sil-obj" style="width:min(340px,84%);transform:rotate(-1deg);--hover-rot:1deg" aria-label="Carved Olive-Wood Nativity"
+            data-sfx="chime"
+            data-pop-title="The Nativity &amp; Luke 2:14"
+            data-pop-tag="8:15 AM · Jesus First"
+            data-pop-note="Doing a nativity together before opening gifts—anchoring the morning, the home, and the year ahead in Christ."
+            data-pop-cta="View Olive-Wood Nativities →"
+            data-pop-href="https://www.amazon.com/s?k=hand+carved+olive+wood+nativity+set+Bethlehem&utm_source=chasearrington&utm_medium=shop&utm_campaign=christmas_morning_storybook&utm_content=olive_wood_nativity"
+            data-track="nativity_set">
+            <img src="./assets/silhouettes/nativity-sil.png" alt="Hand-carved olive-wood Nativity figures">
+            <span class="pin-dot" style="left:48%;top:50%">+</span>
+          </button>
+        </div>
+
+        <!-- Open Bible right beside the Nativity featuring Luke 2:14 -->
+        <div class="open-bible-card">
+          <p>“Glory to God in the highest heaven, and on earth peace to those on whom his favor rests.”</p>
+          <span>Luke 2:14</span>
+        </div>
+        <div class="scene-popup" role="dialog" aria-label="Item note"></div>
+      </div>
+    </article>
+
+    <!-- 10. 8:45 AM — OPENING GIFTS (CHRISTMAS TREE + WYNNIE, HUNTER & KAY + CHRISTMAS MORNING EP) -->
+    <article class="scene scene-left" data-side="left" data-mood="gifts-tree" data-light="light" data-clock="8:45 AM · Opening Gifts">
+      <div class="open-scene" data-scene>
+        <div class="scene-label"><span class="line"></span>8:45 AM · Opening Gifts Under the Tree</div>
+        <div class="cutout-stage" style="min-height:420px">
+          <!-- Real Lit Christmas Tree with Wrapped Gifts Underneath -->
+          <img src="./assets/silhouettes/christmas-tree-sil.png" alt="Lit evergreen Christmas tree with wrapped gifts underneath"
+            style="width:min(310px,78%);filter:drop-shadow(0 24px 32px rgba(36,23,16,.28));pointer-events:none">
+
+          <!-- Wynnie, Hunter & Kay Hardcover Book tucked under the tree -->
+          <button type="button" class="sil-obj sil-abs" style="left:4%;bottom:8%;transform:rotate(-7deg);--hover-rot:-2deg;z-index:12" aria-label="Wynnie, Hunter & Kay picture book"
+            data-sfx="paper"
+            data-pop-title="Wynnie, Hunter &amp; Kay"
+            data-pop-tag="SCOUT Publishing Co. · Waitlist"
+            data-pop-note="“Little adventures. Lifelong virtues.” — Chase's original children's picture book collection inspired by his three daughters (currently in development)."
+            data-pop-cta="Join the Waitlist ↓"
+            data-pop-href="#waitlist"
+            data-pop-same="true"
+            data-track="wynnie_hunter_kay_waitlist">
+            <div class="whk-book"><img src="./assets/wynnie-hunter-kay.jpg" alt="Wynnie, Hunter & Kay book cover"></div>
+            <span class="pin-dot" style="right:-6px;top:-6px">+</span>
+          </button>
+
+          <!-- Christmas Morning EP Vinyl Sleeve beside the presents -->
+          <button type="button" class="sil-obj sil-abs" style="right:4%;bottom:6%;transform:rotate(5deg);--hover-rot:8deg;z-index:11" aria-label="Christmas Morning EP"
+            data-sfx="vinyl"
+            data-pop-title="Christmas Morning EP"
+            data-pop-tag="Original · Live Studio EP"
+            data-pop-note="Six Christmas songs recorded live in one room. Spin the interactive vinyl player or open the Spotify playlist."
+            data-pop-cta="Listen to the EP →"
+            data-pop-href="https://chasearrington.com/listen/?utm_source=chasearrington&utm_medium=shop&utm_campaign=christmas_morning_storybook&utm_content=christmas_morning_ep"
+            data-pop-extra-cta="Spotify Playlist →"
+            data-pop-extra-href="https://open.spotify.com/playlist/0vayy360nHGmo5jhF0isiP"
+            data-track="christmas_morning_ep">
+            <div class="lp-wrap">
+              <div class="vinyl-disc" aria-hidden="true"></div>
+              <img class="lp-sleeve-img" src="./assets/sleeve-front.jpg" alt="Christmas Morning EP album cover">
+            </div>
+            <span class="pin-dot" style="left:6px;top:6px;z-index:10">+</span>
+          </button>
+        </div>
+        <div class="scene-popup" role="dialog" aria-label="Item note"></div>
+      </div>
+      <div class="scene-node" aria-hidden="true"></div>
+      <div class="scene-whisper">Under the tree: real stories, live music, and things worth keeping.<small>Opening Gifts</small></div>
+    </article>
+
+    <!-- 11. 9:15 AM — CELEBRATION FINALE ("YEAH, YOU DID CHRISTMAS MORNING!") -->
+    <article class="scene scene-full" id="finaleScene" data-side="center" data-mood="finale" data-light="dark" data-clock="9:15 AM · Merry Christmas!">
+      <div class="finale-stage">
+        <div class="confetti-burst" id="confettiBurst" aria-hidden="true"></div>
+        <div class="scene-label" style="color:var(--gold);justify-content:center"><span class="line"></span>Merry Christmas<span class="line"></span></div>
+        <h2>Yeah, you did Christmas Morning!</h2>
+        <p>Tea by eleven, thoughts in the SCOUT Journal, lemon in your water, Dutch Baby rising with the girls, Jesus first at the Nativity, and gifts under the tree. Wishing your home a joyful, unhurried Christmas.</p>
+        <div style="display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap">
+          <button type="button" class="oven-btn primary" id="btnCelebrate">✦ Celebrate Again</button>
+          <a class="oven-btn" href="#roadmap" style="text-decoration:none;display:inline-flex;align-items:center">↑ Walk Morning Again</a>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</main>
+
+<!-- Kit Waitlist Form (10328221) for SCOUT Journal & Wynnie, Hunter & Kay -->
+<section class="waitlist-band" id="waitlist">
+  <div class="waitlist-inner">
+    <h2>Reserve SCOUT Journal &amp; Wynnie, Hunter &amp; Kay.</h2>
+    <p>Reserve a place by email—no payment today—for the SCOUT pocket field journal, <em>Wynnie, Hunter &amp; Kay</em> from SCOUT Publishing Co., and new music notes.</p>
+    <form class="kit-form" id="scoutForm" action="https://app.kit.com/forms/10328221/subscriptions" method="post" data-kit-form="10328221" novalidate>
+      <label class="sr" for="waitEmail">Email address</label>
+      <input type="email" id="waitEmail" name="email_address" placeholder="you@example.com" required>
+      <button type="submit">Join the Waitlist</button>
+    </form>
+    <p class="kit-msg" id="kitMsg" role="status" aria-live="polite"></p>
+  </div>
+</section>
+
+<!-- Quiet Work Together Footer Strip -->
+<section class="quiet-work" aria-labelledby="work-heading">
+  <div class="quiet-wrap">
+    <div class="quiet-head">
+      <h3 id="work-heading">Work Together</h3>
+      <span>Outside the shop</span>
+    </div>
+    <div class="quiet-grid">
+      <a class="quiet-card" href="mailto:chase@chasearrington.com?subject=Grow%20business%20with%20Arrington%20Group" data-track="work_arrington_group">
+        <img src="./assets/arrington-workbook.png" alt="Arrington Group">
+        <div><strong>Arrington Group</strong><span>Brand, marketing, and growth advisory for founders.</span></div>
+      </a>
+      <a class="quiet-card" href="mailto:chase@chasearrington.com?subject=Dale%20Carnegie%20Leadership%20Training" data-track="work_dale_carnegie">
+        <img src="./assets/dale-carnegie.jpg" alt="Dale Carnegie leadership training">
+        <div><strong>Dale Carnegie Leadership Training</strong><span>Relationship-driven leadership and sales training for teams.</span></div>
+      </a>
+    </div>
+    <p class="ftc">Some links on this page are affiliate links (including Dingbats). If you buy through them, I may earn a small commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</p>
+  </div>
+</section>
+
+<footer>
+  <div style="font-family:var(--serif);font-size:1.3rem;font-weight:700;margin-bottom:.4rem">Chase Arrington</div>
+  <div><a href="https://chasearrington.com/">Home</a><a href="https://chasearrington.com/listen/">Listen</a><a href="./dutch-baby-recipe.pdf" target="_blank" rel="noopener noreferrer">Dutch Baby PDF</a></div>
+</footer>
+
+<!-- Dutch Baby Recipe Displayed on the Open Pages of the SCOUT Journal! -->
+<div class="modal-bg" id="scoutRecipeModal" aria-hidden="true">
+  <div class="scout-spread" role="dialog" aria-modal="true" aria-labelledby="scoutSpreadTitle">
+    <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(35,22,20,.14);padding-bottom:.6rem">
+      <div>
+        <div style="font-size:.66rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--crimson)">SCOUT Pocket Field Journal · Field Notes</div>
+        <h3 id="scoutSpreadTitle" style="font-family:var(--serif);font-size:1.75rem;margin:.1rem 0 0">Arrington Family Dutch Baby</h3>
+      </div>
+      <button type="button" id="closeScoutRecipe" style="width:36px;height:36px;border-radius:50%;border:1px solid rgba(35,22,20,.2);background:#fff;font-size:18px;cursor:pointer">×</button>
+    </div>
+    <div class="spread-grid">
+      <div class="spread-page">
+        <h4>Ingredients (Makes 2)</h4>
+        <ul>
+          <li><strong>12 eggs</strong> (high-protein family version)</li>
+          <li><strong>1 cup</strong> whole milk</li>
+          <li><strong>1 cup</strong> flour (½ einkorn + ½ whole wheat)</li>
+          <li><strong>2 tbsp</strong> sugar · <strong>1 tsp</strong> vanilla · <strong>½ tsp</strong> salt</li>
+          <li><strong>½–1 stick</strong> butter in preheated skillet</li>
+          <li><strong>Toppings:</strong> fresh lemon juice, powdered sugar &amp; maple syrup</li>
+        </ul>
+        <p style="font-family:var(--serif);font-style:italic;font-size:1rem;color:var(--ink-soft);margin:.6rem 0 0">“Simple ingredients. Beautiful results.”</p>
+      </div>
+      <div class="spread-page">
+        <h4>Directions</h4>
+        <ol>
+          <li>Preheat oven to <strong>425°F</strong> with deep-dish cast-iron skillet(s) inside.</li>
+          <li>Blend eggs, milk, flour, sugar, vanilla, and salt until smooth.</li>
+          <li>Melt butter in hot skillet, pour batter in, close door &amp; flip the oven light on.</li>
+          <li>Bake <strong>18–22 min</strong> — watch closely from minute 18 to 20–21 as it climbs!</li>
+          <li>Serve immediately with fresh lemon juice &amp; powdered sugar.</li>
+        </ol>
+        <div style="margin-top:1rem;display:flex;gap:.55rem;flex-wrap:wrap">
+          <a class="pop-btn" href="./dutch-baby-recipe.pdf" target="_blank" rel="noopener noreferrer" download="Arrington-Family-Dutch-Baby-Recipe.pdf">Download 2-Page PDF →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+  /* ============================================================
+     1. COZY WEB AUDIO API FOLEY ENGINE (iOS SAFARI-FRIENDLY)
+     ============================================================ */
+  let ctx = null, soundOn = true, lastChimeAt = 0;
+  const soundToggle = document.getElementById('soundToggle');
+
+  function ensureAudio() {
+    if (!soundOn) return null;
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return null;
+      if (!ctx) ctx = new AC();
+      if (ctx.state === 'suspended') ctx.resume();
+      return ctx;
+    } catch { return null; }
+  }
+  // Auto-unlock iOS Safari AudioContext on first user touch/click anywhere
+  ['pointerdown', 'touchstart', 'click'].forEach(ev => {
+    window.addEventListener(ev, () => { if (soundOn) ensureAudio(); }, { once: true, passive: true });
+  });
+
+  soundToggle.addEventListener('click', () => {
+    soundOn = !soundOn;
+    soundToggle.setAttribute('aria-pressed', String(soundOn));
+    soundToggle.classList.toggle('is-muted', !soundOn);
+    soundToggle.textContent = soundOn ? '🔊 Sound On' : '🔇 Muted';
+    if (soundOn) { ensureAudio(); playSFX('lamp'); }
+  });
+
+  function playNoise(dur, freq, q, gainVal, type = 'bandpass') {
+    const c = ensureAudio(); if (!c) return;
+    const len = Math.max(1, Math.floor(c.sampleRate * dur));
+    const buf = c.createBuffer(1, len, c.sampleRate);
+    const data = buf.getChannelData(0);
+    for (let i = 0; i < len; i++) data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (len * 0.45));
+    const src = c.createBufferSource(); src.buffer = buf;
+    const flt = c.createBiquadFilter(); flt.type = type; flt.frequency.value = freq; flt.Q.value = q;
+    const g = c.createGain(); g.gain.setValueAtTime(gainVal, c.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.0001, c.currentTime + dur);
+    src.connect(flt); flt.connect(g); g.connect(c.destination);
+    src.start();
+  }
+
+  function playTone(freq, dur, gainVal, type = 'sine', delay = 0) {
+    const c = ensureAudio(); if (!c) return;
+    const t = c.currentTime + delay;
+    const o = c.createOscillator(); o.type = type; o.frequency.setValueAtTime(freq, t);
+    const g = c.createGain(); g.gain.setValueAtTime(0.0001, t);
+    g.gain.linearRampToValueAtTime(gainVal, t + 0.015);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    o.connect(g); g.connect(c.destination);
+    o.start(t); o.stop(t + dur + 0.02);
+  }
+
+  function playSFX(kind) {
+    if (!soundOn) return;
+    if (kind === 'lamp') { playNoise(0.045, 1900, 3, 0.14); playTone(320, 0.06, 0.06, 'triangle'); }
+    else if (kind === 'clink') { playTone(1680, 0.22, 0.055, 'sine'); playTone(2540, 0.16, 0.03, 'sine', 0.015); }
+    else if (kind === 'paper') { playNoise(0.14, 1400, 1.1, 0.11); }
+    else if (kind === 'pour') { playNoise(0.32, 850, 1.5, 0.09); }
+    else if (kind === 'sugar') { playNoise(0.22, 3600, 0.8, 0.07, 'highpass'); }
+    else if (kind === 'door') { playTone(180, 0.18, 0.08, 'triangle'); playNoise(0.12, 620, 2.2, 0.1); }
+    else if (kind === 'ding') { playTone(1318.5, 0.9, 0.09, 'sine'); playTone(2637, 0.7, 0.04, 'sine', 0.01); }
+    else if (kind === 'steps') {
+      [0, 0.15, 0.28, 0.42, 0.56].forEach((d, i) => {
+        setTimeout(() => { playTone(115 + i * 14, 0.07, 0.09, 'triangle'); playNoise(0.05, 420, 1.2, 0.08); }, d * 1000);
+      });
+    }
+    else if (kind === 'vinyl') {
+      [261.6, 329.6, 392.0, 493.9].forEach((f, i) => playTone(f, 0.85, 0.045, 'triangle', i * 0.05));
+    }
+    else if (kind === 'chime') {
+      [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => playTone(f, 1.1, 0.045, 'sine', i * 0.12));
+    }
+    else if (kind === 'celebrate') {
+      [523.25, 659.25, 783.99, 1046.5, 1318.5].forEach((f, i) => playTone(f, 1.2, 0.055, 'triangle', i * 0.08));
+    }
+  }
+
+  /* ============================================================
+     2. LIGHTWEIGHT DRIFTING SNOWFLAKES
+     ============================================================ */
+  const snowLayer = document.getElementById('snowLayer');
+  for (let i = 0; i < 22; i++) {
+    const f = document.createElement('span');
+    f.className = 'flake';
+    const sz = 2.5 + Math.random() * 4;
+    f.style.width = sz + 'px'; f.style.height = sz + 'px';
+    f.style.left = (Math.random() * 100).toFixed(1) + '%';
+    f.style.opacity = (0.28 + Math.random() * 0.45).toFixed(2);
+    f.style.animationDuration = (9 + Math.random() * 12).toFixed(1) + 's';
+    f.style.animationDelay = (-Math.random() * 14).toFixed(1) + 's';
+    snowLayer.appendChild(f);
+  }
+
+  /* ============================================================
+     3. ROADMAP SCROLL ENGINE, AMBIANCE & HAT-OFF AT NATIVITY
+     ============================================================ */
+  const roadmap = document.getElementById('roadmap');
+  const roadSvg = document.getElementById('roadSvg');
+  const roadBg = document.getElementById('roadStitchBg');
+  const roadProg = document.getElementById('roadStitchProg');
+  const traveler = document.getElementById('traveler');
+  const clockLabel = document.getElementById('clockLabel');
+  const scenes = Array.from(document.querySelectorAll('.scene'));
+  const ambLayers = Array.from(document.querySelectorAll('.ambiance-layer'));
+
+  let pathLen = 1, activeMood = 'night-tea';
+
+  function setMood(mood, lightMode, clockText, hatOff) {
+    if (mood && mood !== activeMood) {
+      activeMood = mood;
+      ambLayers.forEach(l => l.classList.toggle('is-on', l.dataset.amb === mood));
+      document.body.classList.toggle('is-light-mood', lightMode === 'light');
+      const now = Date.now();
+      if (now - lastChimeAt > 1800) {
+        lastChimeAt = now;
+        if (mood === 'nativity-candle') playSFX('chime');
+        else if (mood === 'stairs') playSFX('steps');
+      }
+    }
+    traveler.classList.toggle('hat-off', hatOff === 'true');
+    if (clockText) clockLabel.textContent = clockText;
+  }
+
+  function buildRoad() {
+    const rect = roadmap.getBoundingClientRect();
+    const w = roadmap.clientWidth, h = roadmap.scrollHeight;
+    roadSvg.setAttribute('viewBox', `0 0 ${w} ${h}`);
+    const isMobile = window.innerWidth <= 860;
+    const cx = isMobile ? 28 : w * 0.5;
+    const swing = isMobile ? 0 : 28;
+
+    const pts = [];
+    const n0 = scenes[0].querySelector('.scene-node');
+    const y0 = n0 ? (n0.getBoundingClientRect().top - rect.top + 7) : 60;
+    pts.push({ x: cx, y: Math.max(12, y0 - 70) });
+
+    scenes.forEach(sc => {
+      const side = sc.dataset.side;
+      const node = sc.querySelector('.scene-node') || sc;
+      const nr = node.getBoundingClientRect();
+      const y = (nr.top - rect.top) + (node === sc ? -18 : 7);
+      let x = cx;
+      if (!isMobile && side === 'left') x = cx - swing;
+      if (!isMobile && side === 'right') x = cx + swing;
+      pts.push({ x, y });
+    });
+
+    const last = pts[pts.length - 1];
+    pts.push({ x: cx, y: Math.min(h - 20, last.y + 80) });
+
+    let d = `M ${pts[0].x.toFixed(1)} ${pts[0].y.toFixed(1)}`;
+    for (let i = 0; i < pts.length - 1; i++) {
+      const a = pts[i], b = pts[i + 1], my = (a.y + b.y) / 2;
+      d += ` C ${a.x.toFixed(1)} ${my.toFixed(1)}, ${b.x.toFixed(1)} ${my.toFixed(1)}, ${b.x.toFixed(1)} ${b.y.toFixed(1)}`;
+    }
+    roadBg.setAttribute('d', d);
+    roadProg.setAttribute('d', d);
+    pathLen = roadProg.getTotalLength() || 1;
+    roadProg.style.strokeDasharray = String(pathLen);
+    onScroll();
+  }
+
+  function onScroll() {
+    const rr = roadmap.getBoundingClientRect();
+    const mid = window.innerHeight * 0.45;
+    const p = Math.min(1, Math.max(0, (mid - rr.top) / Math.max(1, rr.height - 120)));
+    const len = pathLen * p;
+    roadProg.style.strokeDashoffset = String(pathLen - len);
+
+    const pt = roadProg.getPointAtLength(len);
+    const ahead = roadProg.getPointAtLength(Math.min(pathLen, len + 14));
+    const dx = ahead.x - pt.x;
+    traveler.style.transform = `translate3d(${pt.x.toFixed(1)}px, ${pt.y.toFixed(1)}px, 0)`;
+
+    let closest = scenes[0], best = Infinity;
+    for (const sc of scenes) {
+      const r = sc.getBoundingClientRect();
+      const dist = Math.abs((r.top + r.height * 0.42) - mid);
+      if (dist < best) { best = dist; closest = sc; }
+    }
+    if (Math.abs(dx) > 0.3) traveler.classList.toggle('facing-right', dx > 0);
+    else if (closest.dataset.side === 'right') traveler.classList.add('facing-right');
+    else if (closest.dataset.side === 'left') traveler.classList.remove('facing-right');
+    setMood(closest.dataset.mood, closest.dataset.light, closest.dataset.clock, closest.dataset.hatOff);
+  }
+
+  /* ============================================================
+     4. INTERSECTION TRIGGERS FOR SCENE ANIMATIONS
+     ============================================================ */
+  let scoutPlayed = false, stairsPlayed = false, ovenPlayed = false, finalePlayed = false;
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('is-visible');
+      if (e.target.querySelector('#scoutScene') && !scoutPlayed) {
+        scoutPlayed = true;
+        setTimeout(() => document.getElementById('scoutScene').classList.add('scout-writing'), 350);
+      }
+      if (e.target.id === 'stairsScene' && !stairsPlayed) {
+        stairsPlayed = true;
+        e.target.classList.add('stairs-active');
+      }
+      if (e.target.id === 'oven-beat' && !ovenPlayed) {
+        ovenPlayed = true;
+        playOven();
+      }
+      if (e.target.id === 'finaleScene' && !finalePlayed) {
+        finalePlayed = true;
+        triggerFinale();
+      }
+    });
+  }, { threshold: 0.25 });
+  scenes.forEach(s => io.observe(s));
+
+  // Scene 1: Lamp click
+  const teaScene = document.getElementById('teaScene');
+  document.getElementById('btnLamp').addEventListener('click', (e) => {
+    e.stopPropagation();
+    playSFX('lamp');
+    const off = teaScene.classList.toggle('lamp-off');
+    e.target.textContent = off ? 'Turn Lamp On' : 'Click Lamp';
+  });
+
+  // Scene 2: Replay SCOUT writing
+  const scoutScene = document.getElementById('scoutScene');
+  document.getElementById('btnWriteAgain').addEventListener('click', (e) => {
+    e.stopPropagation();
+    playSFX('paper');
+    scoutScene.classList.remove('scout-writing');
+    void scoutScene.offsetWidth;
+    scoutScene.classList.add('scout-writing');
+  });
+
+  // Scene 5: Replay footsteps
+  const stairsScene = document.getElementById('stairsScene');
+  document.getElementById('btnSteps').addEventListener('click', (e) => {
+    e.stopPropagation();
+    playSFX('steps');
+    stairsScene.classList.remove('stairs-active');
+    void stairsScene.offsetWidth;
+    stairsScene.classList.add('stairs-active');
+  });
+
+  // Scene 7: Mobile-Safe Interactive Oven
+  const ovenInner = document.getElementById('ovenInner');
+  const ovenClock = document.getElementById('ovenClock');
+  let ovenTOs = [], clockIV = null;
+  function clearOven() { ovenTOs.forEach(clearTimeout); ovenTOs = []; if (clockIV) { clearInterval(clockIV); clockIV = null; } }
+  function runClock(a, b, ms) {
+    if (clockIV) clearInterval(clockIV);
+    const t0 = performance.now();
+    clockIV = setInterval(() => {
+      const k = Math.min(1, (performance.now() - t0) / ms);
+      const s = Math.round(a + (b - a) * k);
+      ovenClock.textContent = String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
+      if (k >= 1) { clearInterval(clockIV); clockIV = null; }
+    }, 50);
+  }
+  function playOven() {
+    clearOven();
+    ovenInner.classList.remove('door-open', 'pan-sliding', 'light-on', 'puff-1', 'puff-2');
+    ovenClock.textContent = '00:00';
+    ovenInner.classList.add('door-open', 'pan-sliding');
+    playSFX('door');
+    ovenTOs.push(setTimeout(() => ovenInner.classList.remove('pan-sliding'), 480));
+    ovenTOs.push(setTimeout(() => {
+      ovenInner.classList.remove('door-open');
+      ovenInner.classList.add('light-on');
+      playSFX('lamp');
+      runClock(0, 1080, 1700);
+    }, 1200));
+    ovenTOs.push(setTimeout(() => ovenInner.classList.add('puff-1'), 2100));
+    ovenTOs.push(setTimeout(() => {
+      ovenInner.classList.add('puff-2');
+      runClock(1080, 1230, 1400);
+      playSFX('ding');
+    }, 3050));
+  }
+  document.getElementById('btnOvenPlay').addEventListener('click', playOven);
+  document.getElementById('btnOvenDoor').addEventListener('click', () => { playSFX('door'); ovenInner.classList.toggle('door-open'); });
+  document.getElementById('btnOvenLight').addEventListener('click', () => { playSFX('lamp'); ovenInner.classList.toggle('light-on'); });
+
+  // Scene 11: Celebration Finale Confetti Burst
+  const finaleScene = document.getElementById('finaleScene');
+  const confettiBurst = document.getElementById('confettiBurst');
+  function triggerFinale() {
+    confettiBurst.innerHTML = '';
+    const colors = ['#e4be6c', '#fcf8f0', '#b82529', '#3f6e3f', '#f4d68c'];
+    for (let i = 0; i < 36; i++) {
+      const p = document.createElement('span');
+      p.className = 'conf-piece';
+      const ang = (Math.PI * 2 * i) / 36 + (Math.random() - 0.5) * 0.25;
+      const dist = 110 + Math.random() * 240;
+      p.style.background = colors[i % colors.length];
+      p.style.setProperty('--tx', (Math.cos(ang) * dist).toFixed(0) + 'px');
+      p.style.setProperty('--ty', (Math.sin(ang) * dist).toFixed(0) + 'px');
+      p.style.setProperty('--rot', ((Math.random() - 0.5) * 540).toFixed(0) + 'deg');
+      confettiBurst.appendChild(p);
+    }
+    finaleScene.classList.remove('finale-active');
+    void finaleScene.offsetWidth;
+    finaleScene.classList.add('finale-active');
+    playSFX('celebrate');
+  }
+  document.getElementById('btnCelebrate').addEventListener('click', triggerFinale);
+
+  /* ============================================================
+     5. CONTAINED IN-SCENE POP-UPS + SCOUT JOURNAL RECIPE MODAL
+     ============================================================ */
+  const scoutRecipeModal = document.getElementById('scoutRecipeModal');
+  function openScoutRecipe() {
+    playSFX('paper');
+    scoutRecipeModal.classList.add('is-open');
+    scoutRecipeModal.setAttribute('aria-hidden', 'false');
+  }
+  document.getElementById('closeScoutRecipe').addEventListener('click', () => {
+    playSFX('paper');
+    scoutRecipeModal.classList.remove('is-open');
+    scoutRecipeModal.setAttribute('aria-hidden', 'true');
+  });
+  scoutRecipeModal.addEventListener('click', e => {
+    if (e.target === scoutRecipeModal) {
+      scoutRecipeModal.classList.remove('is-open');
+      scoutRecipeModal.setAttribute('aria-hidden', 'true');
+    }
+  });
+
+  function closeAllPopups(except) {
+    document.querySelectorAll('.scene-popup.is-open').forEach(p => { if (p !== except) p.classList.remove('is-open'); });
+  }
+
+  document.querySelectorAll('[data-pop-title]').forEach(trigger => {
+    trigger.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const sceneEl = trigger.closest('[data-scene]');
+      if (!sceneEl) return;
+      const pop = sceneEl.querySelector('.scene-popup');
+      closeAllPopups(pop);
+      const d = trigger.dataset;
+      playSFX(d.sfx || 'paper');
+
+      const isSame = d.popSame === 'true';
+      const targetAttr = isSame ? '' : 'target="_blank" rel="noopener noreferrer"';
+      const dlAttr = (d.popHref || '').endsWith('.pdf') ? 'download="Arrington-Family-Dutch-Baby-Recipe.pdf"' : '';
+
+      let primaryBtn = '';
+      if (d.popModalPrimary === 'true') {
+        primaryBtn = `<button type="button" class="pop-btn" data-open-scout-spread>${d.popCta || 'Open Recipe'}</button>`;
+      } else {
+        primaryBtn = `<a class="pop-btn" href="${d.popHref || '#'}" ${targetAttr} ${dlAttr} data-track-pop="${d.track || ''}">${d.popCta || 'Open →'}</a>`;
+      }
+
+      let extra = '';
+      if (d.popExtraHref) {
+        const exDl = d.popExtraHref.endsWith('.pdf') ? 'download="Arrington-Family-Dutch-Baby-Recipe.pdf"' : '';
+        extra = `<a class="pop-btn secondary" href="${d.popExtraHref}" target="_blank" rel="noopener noreferrer" ${exDl}>${d.popExtraCta}</a>`;
+      }
+      if (d.popModal === 'true') {
+        extra += `<button type="button" class="pop-btn secondary" data-open-scout-spread>View in SCOUT Journal</button>`;
+      }
+
+      pop.innerHTML = `
+        <button type="button" class="pop-close" aria-label="Close note">×</button>
+        <div class="pop-tag">${d.popTag || ''}</div>
+        <h4 class="pop-title">${d.popTitle || ''}</h4>
+        <p class="pop-note">${d.popNote || ''}</p>
+        <div class="pop-actions">${primaryBtn}${extra}</div>
+      `;
+      pop.classList.add('is-open');
+
+      pop.querySelector('.pop-close').addEventListener('click', ev => {
+        ev.stopPropagation(); playSFX('paper'); pop.classList.remove('is-open');
+      });
+      const sm = pop.querySelector('[data-open-scout-spread]');
+      if (sm) sm.addEventListener('click', () => {
+        if (typeof gtag === 'function') gtag('event', 'shop_item_click', { item_name: d.track, section: 'christmas_morning_storybook_v4' });
+        openScoutRecipe();
+      });
+      const cta = pop.querySelector('[data-track-pop]');
+      if (cta) cta.addEventListener('click', () => {
+        if (typeof gtag === 'function') gtag('event', 'shop_item_click', { item_name: d.track, section: 'christmas_morning_storybook_v4' });
+        if (isSame) pop.classList.remove('is-open');
+      });
+    });
+  });
+
+  document.addEventListener('click', e => { if (!e.target.closest('.scene-popup')) closeAllPopups(null); });
+
+  // Waitlist Kit Form (10328221)
+  document.getElementById('scoutForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const em = document.getElementById('waitEmail').value.trim();
+    const msg = document.getElementById('kitMsg');
+    if (!em || !em.includes('@')) { msg.textContent = 'Enter a valid email address.'; return; }
+    playSFX('chime');
+    msg.textContent = 'Spot reserved for ' + em + ' on Kit waitlist (form 10328221).';
+    if (typeof gtag === 'function') gtag('event', 'waitlist_submit', { form_id: '10328221' });
+    e.target.reset();
+  });
+
+  let raf = false;
+  window.addEventListener('scroll', () => { if (!raf) { requestAnimationFrame(() => { onScroll(); raf = false; }); raf = true; } }, { passive: true });
+  window.addEventListener('resize', buildRoad);
+  window.addEventListener('load', buildRoad);
+  buildRoad();
+})();
+</script>
 </body>
 </html>
