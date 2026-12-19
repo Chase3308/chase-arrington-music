@@ -3,6 +3,8 @@
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.55;-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}
+picture{display:contents}
+picture>source{display:none}
 a{color:inherit}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .eyebrow{font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;margin:0 0 .75rem;color:var(--gold)}

@@ -21,7 +21,10 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23721114'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='%23f6efe3' font-family='Georgia,serif'%3ECA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="image" type="image/avif" href="assets/sleeve-front-800.avif" imagesrcset="assets/sleeve-front-800.avif 800w, assets/sleeve-front.avif 960w" imagesizes="(max-width: 700px) 62vw, 400px" fetchpriority="high">
 <script>document.documentElement.className+=" js"</script>
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="vinyl.css">
@@ -52,28 +55,32 @@
 <section class="hero" id="music">
   <div class="hero-inner">
     <div class="hero-art">
-      <noscript><figure class="static-art"><img src="assets/cover.jpg" width="1100" height="1110" alt="Christmas Morning by Chase Arrington: cream LP sleeve with green vinyl on crimson"></figure></noscript>
+      <noscript><figure class="static-art"><picture><source type="image/webp" srcset="assets/cover.webp"><img src="assets/cover.jpg" width="1100" height="1110" alt="Christmas Morning by Chase Arrington: cream LP sleeve with green vinyl on crimson"></picture></figure></noscript>
       <div class="vinyl" id="vinyl" data-open="false" data-side="A" data-back="false">
         <div class="vinyl-stage">
           <div class="vinyl-group">
             <div class="record-slide">
               <div class="record-spin">
                 <button type="button" class="record" id="recordBtn" aria-label="Flip the record to Side B" inert>
-                  <span class="rface rface-a" aria-hidden="true"><span class="rdisc"></span><svg viewBox="0 0 200 200" focusable="false"><circle cx="100" cy="100" r="77.5" fill="none" stroke="#041a0e" stroke-opacity=".7" stroke-width="1.1"/><circle cx="100" cy="100" r="78.9" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width=".5"/><circle cx="100" cy="100" r="56.6" fill="none" stroke="#041a0e" stroke-opacity=".7" stroke-width="1.1"/><circle cx="100" cy="100" r="58.0" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width=".5"/><circle cx="100" cy="100" r="35" fill="#f4ead7"/><circle cx="100" cy="100" r="33" fill="none" stroke="#721114" stroke-opacity=".3" stroke-width=".5"/><image href="assets/wordmark-crimson.png" x="84" y="71" width="32" height="19.5"/><text x="100" y="109" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="3.4" letter-spacing=".7" font-weight="600" fill="#4d0a0d">CHASE ARRINGTON</text><text x="100" y="121" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#721114">SIDE A</text><text x="100" y="127.6" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="3.4" letter-spacing=".6" font-weight="500" fill="#4d0a0d">TRACKS 1 · 2 · 3</text><text x="100" y="133.2" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="2.8" letter-spacing=".5" fill="#4d0a0d" fill-opacity=".75">LP X26MAS</text><circle cx="100" cy="100" r="2.3" fill="#0a2a17"/></svg></span>
-                  <span class="rface rface-b" aria-hidden="true"><span class="rdisc"></span><svg viewBox="0 0 200 200" focusable="false"><circle cx="100" cy="100" r="71.0" fill="none" stroke="#041a0e" stroke-opacity=".7" stroke-width="1.1"/><circle cx="100" cy="100" r="72.4" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width=".5"/><circle cx="100" cy="100" r="55.2" fill="none" stroke="#041a0e" stroke-opacity=".7" stroke-width="1.1"/><circle cx="100" cy="100" r="56.6" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width=".5"/><circle cx="100" cy="100" r="35" fill="#f4ead7"/><circle cx="100" cy="100" r="33" fill="none" stroke="#721114" stroke-opacity=".3" stroke-width=".5"/><image href="assets/wordmark-crimson.png" x="84" y="71" width="32" height="19.5"/><text x="100" y="109" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="3.4" letter-spacing=".7" font-weight="600" fill="#4d0a0d">CHASE ARRINGTON</text><text x="100" y="121" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#721114">SIDE B</text><text x="100" y="127.6" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="3.4" letter-spacing=".6" font-weight="500" fill="#4d0a0d">TRACKS 4 · 5 · 6</text><text x="100" y="133.2" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="2.8" letter-spacing=".5" fill="#4d0a0d" fill-opacity=".75">LP X26MAS</text><circle cx="100" cy="100" r="2.3" fill="#0a2a17"/></svg></span>
+                  <span class="rface rface-a" aria-hidden="true"><span class="rdisc"></span><svg viewBox="0 0 200 200" focusable="false"><circle cx="100" cy="100" r="77.5" fill="none" stroke="#041a0e" stroke-opacity=".7" stroke-width="1.1"/><circle cx="100" cy="100" r="78.9" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width=".5"/><circle cx="100" cy="100" r="56.6" fill="none" stroke="#041a0e" stroke-opacity=".7" stroke-width="1.1"/><circle cx="100" cy="100" r="58.0" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width=".5"/><circle cx="100" cy="100" r="35" fill="#f4ead7"/><circle cx="100" cy="100" r="33" fill="none" stroke="#721114" stroke-opacity=".3" stroke-width=".5"/><image href="assets/wordmark-crimson.webp" x="84" y="71" width="32" height="19.5"/><text x="100" y="109" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="3.4" letter-spacing=".7" font-weight="600" fill="#4d0a0d">CHASE ARRINGTON</text><text x="100" y="121" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#721114">SIDE A</text><text x="100" y="127.6" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="3.4" letter-spacing=".6" font-weight="500" fill="#4d0a0d">TRACKS 1 · 2 · 3</text><text x="100" y="133.2" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="2.8" letter-spacing=".5" fill="#4d0a0d" fill-opacity=".75">LP X26MAS</text><circle cx="100" cy="100" r="2.3" fill="#0a2a17"/></svg></span>
+                  <span class="rface rface-b" aria-hidden="true"><span class="rdisc"></span><svg viewBox="0 0 200 200" focusable="false"><circle cx="100" cy="100" r="71.0" fill="none" stroke="#041a0e" stroke-opacity=".7" stroke-width="1.1"/><circle cx="100" cy="100" r="72.4" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width=".5"/><circle cx="100" cy="100" r="55.2" fill="none" stroke="#041a0e" stroke-opacity=".7" stroke-width="1.1"/><circle cx="100" cy="100" r="56.6" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width=".5"/><circle cx="100" cy="100" r="35" fill="#f4ead7"/><circle cx="100" cy="100" r="33" fill="none" stroke="#721114" stroke-opacity=".3" stroke-width=".5"/><image href="assets/wordmark-crimson.webp" x="84" y="71" width="32" height="19.5"/><text x="100" y="109" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="3.4" letter-spacing=".7" font-weight="600" fill="#4d0a0d">CHASE ARRINGTON</text><text x="100" y="121" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#721114">SIDE B</text><text x="100" y="127.6" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="3.4" letter-spacing=".6" font-weight="500" fill="#4d0a0d">TRACKS 4 · 5 · 6</text><text x="100" y="133.2" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="2.8" letter-spacing=".5" fill="#4d0a0d" fill-opacity=".75">LP X26MAS</text><circle cx="100" cy="100" r="2.3" fill="#0a2a17"/></svg></span>
                 </button>
               </div>
             </div>
             <div class="sleeve">
               <div class="sleeve-flip">
                 <div class="sface sface-front" id="sleeveFront">
-                  <img src="assets/sleeve-front.jpg" width="960" height="960" alt="Christmas Morning by Chase Arrington, front cover: a cream LP sleeve with a crimson border, the title in red and green lettering, and Chase in a Santa hat and green bow tie" fetchpriority="high" decoding="async">
+                  <picture>
+                    <source type="image/avif" srcset="assets/sleeve-front-800.avif 800w, assets/sleeve-front.avif 960w" sizes="(max-width: 700px) 62vw, 400px">
+                    <source type="image/webp" srcset="assets/sleeve-front-560.webp 560w, assets/sleeve-front-800.webp 800w, assets/sleeve-front.webp 960w" sizes="(max-width: 700px) 62vw, 400px">
+                    <img src="assets/sleeve-front.jpg" srcset="assets/sleeve-front-560.jpg 560w, assets/sleeve-front-800.jpg 800w, assets/sleeve-front.jpg 960w" sizes="(max-width: 700px) 62vw, 400px" width="960" height="960" alt="Christmas Morning by Chase Arrington, front cover: a cream LP sleeve with a crimson border, the title in red and green lettering, and Chase in a Santa hat and green bow tie" fetchpriority="high" decoding="async">
+                  </picture>
                   <button type="button" class="sleeve-btn" id="sleeveBtn" aria-expanded="false" aria-controls="sides" aria-label="Open the album: slide the record out of the sleeve"></button>
                 </div>
                 <div class="sface sface-back" id="sleeveBack" inert>
                   <picture class="back-art">
-                    <source type="image/webp" srcset="assets/sleeve-back-1200.webp 1200w, assets/sleeve-back-2000.webp 2000w" sizes="(max-width: 1179px) min(100vw - 2.5rem, 400px), (max-width: 1439px) 31vw, 400px">
-                    <img src="assets/sleeve-back-2000.jpg" srcset="assets/sleeve-back-1200.jpg 1200w, assets/sleeve-back-2000.jpg 2000w" sizes="(max-width: 1179px) min(100vw - 2.5rem, 400px), (max-width: 1439px) 31vw, 400px" width="2000" height="2000" alt="Christmas Morning back cover: crimson with the tracklist, four black-and-white studio photos of the band, Chase’s liner notes, and credits" loading="lazy" decoding="async">
+                    <source type="image/webp" srcset="assets/sleeve-back-800.webp 800w, assets/sleeve-back-1200.webp 1200w" sizes="(max-width: 1179px) min(100vw - 2.5rem, 400px), (max-width: 1439px) 31vw, 400px">
+                    <img src="assets/sleeve-back-800.jpg" srcset="assets/sleeve-back-800.jpg 800w, assets/sleeve-back-1200.jpg 1200w" sizes="(max-width: 1179px) min(100vw - 2.5rem, 400px), (max-width: 1439px) 31vw, 400px" width="2000" height="2000" alt="Christmas Morning back cover: crimson with the tracklist, four black-and-white studio photos of the band, Chase’s liner notes, and credits" loading="lazy" decoding="async">
                   </picture>
                   <a class="back-full" href="assets/sleeve-back-2000.jpg" target="_blank" rel="noopener" aria-label="View the full-size back cover (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M10.5 7.5v6M7.5 10.5h6" stroke="currentColor" stroke-width="2"/></svg></a>
                   <div class="about sr" id="aboutText">
@@ -159,7 +166,7 @@
       <div class="scar-stage">
         <div class="scar-player" id="scarPlayer">
           <button type="button" class="scar-poster" id="scarPoster" aria-label="Play video 1: Christmas Day in the Morning">
-            <img id="scarImg" src="assets/sessions/session-1.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
+            <picture><source type="image/webp" srcset="assets/sessions/session-1-800.webp 800w, assets/sessions/session-1.webp 1280w" sizes="(max-width: 960px) 100vw, 960px"><img id="scarImg" src="assets/sessions/session-1.jpg" srcset="assets/sessions/session-1-800.jpg 800w, assets/sessions/session-1.jpg 1280w" sizes="(max-width: 960px) 100vw, 960px" width="1280" height="720" alt="" loading="lazy" decoding="async"></picture>
             <span class="scar-play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M8 5.5v13l10.5-6.5z"/></svg></span>
           </button>
         </div>
@@ -174,27 +181,27 @@
       </div>
       <div class="scar-thumbs" id="scarThumbs" aria-label="Choose a session video">
         <button type="button" class="sc-thumb is-active" data-i="0" aria-label="Show video 1: Christmas Day in the Morning" aria-current="true">
-          <img src="assets/sessions/session-1-thumb.jpg" width="320" height="180" alt="" loading="lazy" decoding="async">
+          <picture><source type="image/webp" srcset="assets/sessions/session-1-thumb.webp"><img src="assets/sessions/session-1-thumb.jpg" width="320" height="180" alt="" loading="lazy" decoding="async"></picture>
           <span class="sc-thumb-t"><span class="sc-thumb-n">1</span>Christmas Day in the Morning</span>
         </button>
         <button type="button" class="sc-thumb" data-i="1" aria-label="Show video 2: Wexford Carol">
-          <img src="assets/sessions/session-2-thumb.jpg" width="320" height="180" alt="" loading="lazy" decoding="async">
+          <picture><source type="image/webp" srcset="assets/sessions/session-2-thumb.webp"><img src="assets/sessions/session-2-thumb.jpg" width="320" height="180" alt="" loading="lazy" decoding="async"></picture>
           <span class="sc-thumb-t"><span class="sc-thumb-n">2</span>Wexford Carol</span>
         </button>
         <button type="button" class="sc-thumb" data-i="2" aria-label="Show video 3: Welcome to Our World">
-          <img src="assets/sessions/session-3-thumb.jpg" width="320" height="180" alt="" loading="lazy" decoding="async">
+          <picture><source type="image/webp" srcset="assets/sessions/session-3-thumb.webp"><img src="assets/sessions/session-3-thumb.jpg" width="320" height="180" alt="" loading="lazy" decoding="async"></picture>
           <span class="sc-thumb-t"><span class="sc-thumb-n">3</span>Welcome to Our World</span>
         </button>
         <button type="button" class="sc-thumb" data-i="3" aria-label="Show video 4: I’ll Be Home For Christmas">
-          <img src="assets/sessions/session-4-thumb.jpg" width="320" height="180" alt="" loading="lazy" decoding="async">
+          <picture><source type="image/webp" srcset="assets/sessions/session-4-thumb.webp"><img src="assets/sessions/session-4-thumb.jpg" width="320" height="180" alt="" loading="lazy" decoding="async"></picture>
           <span class="sc-thumb-t"><span class="sc-thumb-n">4</span>I’ll Be Home For Christmas</span>
         </button>
         <button type="button" class="sc-thumb" data-i="4" aria-label="Show video 5: Christmas Song">
-          <img src="assets/sessions/session-5-thumb.jpg" width="320" height="180" alt="" loading="lazy" decoding="async">
+          <picture><source type="image/webp" srcset="assets/sessions/session-5-thumb.webp"><img src="assets/sessions/session-5-thumb.jpg" width="320" height="180" alt="" loading="lazy" decoding="async"></picture>
           <span class="sc-thumb-t"><span class="sc-thumb-n">5</span>Christmas Song</span>
         </button>
         <button type="button" class="sc-thumb" data-i="5" aria-label="Show video 6: Silver Bells">
-          <img src="assets/sessions/session-6-thumb.jpg" width="320" height="180" alt="" loading="lazy" decoding="async">
+          <picture><source type="image/webp" srcset="assets/sessions/session-6-thumb.webp"><img src="assets/sessions/session-6-thumb.jpg" width="320" height="180" alt="" loading="lazy" decoding="async"></picture>
           <span class="sc-thumb-t"><span class="sc-thumb-n">6</span>Silver Bells</span>
         </button>
       </div>
@@ -208,7 +215,10 @@
   <div class="bts-inner">
     <p class="eyebrow dark">Behind the scenes</p>
     <div class="bts-feature">
-      <img src="assets/bts/studio-room.jpg" width="1800" height="1013" alt="Behind the scenes at Fifty Fifty Studios: the drummer at the kit and the pianist at the piano." decoding="async">
+      <picture>
+        <source type="image/webp" srcset="assets/bts/studio-room-900.webp 900w, assets/bts/studio-room.webp 1800w" sizes="(max-width: 859px) 100vw, 620px">
+        <img src="assets/bts/studio-room-900.jpg" srcset="assets/bts/studio-room-900.jpg 900w, assets/bts/studio-room.jpg 1800w" sizes="(max-width: 859px) 100vw, 620px" width="1800" height="1013" alt="Behind the scenes at Fifty Fifty Studios: the drummer at the kit and the pianist at the piano." loading="lazy" decoding="async">
+      </picture>
       <div class="bts-info">
         <h2>Christmas Morning</h2>
         <p>Six live studio recordings. One room, two hours, zero AI.</p>
@@ -252,7 +262,7 @@
   </div>
 </footer>
 
-<script src="script.js"></script>
+<script src="script.js" defer></script>
 <script src="vinyl.js" defer></script>
 <script src="sessions.js" defer></script>
 <script src="artifacts.js" defer></script>
