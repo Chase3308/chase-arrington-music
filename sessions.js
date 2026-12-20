@@ -24,7 +24,7 @@
 
   function posterHTML(i) {
     return '<button type="button" class="scar-poster" id="scarPoster" aria-label="Play video ' + (i + 1) + ': ' + esc(VIDS[i].title) + '">' +
-      '<img id="scarImg" src="assets/sessions/session-' + (i + 1) + '.jpg" width="1280" height="720" alt="" decoding="async">' +
+      '<img id="scarImg" src="assets/sessions/session-' + (i + 1) + '.jpg" width="1280" height="720" alt="Live studio session: ' + esc(VIDS[i].title) + ', Chase Arrington and band at Fifty Fifty Studios" decoding="async">' +
       '<span class="scar-play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M8 5.5v13l10.5-6.5z"/></svg></span></button>';
   }
 

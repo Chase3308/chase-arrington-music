@@ -51,7 +51,7 @@
 .sides-inner{overflow:hidden;min-height:0}
 .sides-card{margin-top:1.4rem;padding:1.15rem 1.25rem 1.25rem;border:1px solid rgba(246,239,227,.22);border-radius:10px;background:rgba(246,239,227,.06)}
 .sides-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:.2rem 1rem;margin-bottom:.6rem}
-.sides-title{font-size:1.9rem;color:var(--cream);display:flex;align-items:baseline;gap:.7rem}
+.sides-title{font-family:var(--serif);font-weight:600;line-height:1.05;margin:0;font-size:1.9rem;color:var(--cream);display:flex;align-items:baseline;gap:.7rem}
 .sides-time{font-family:var(--sans);font-size:.8rem;font-weight:500;letter-spacing:.12em;color:var(--gold)}
 .sides-sub{margin:0;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(246,239,227,.7)}
 .tracks{list-style:none;margin:0;padding:0}
