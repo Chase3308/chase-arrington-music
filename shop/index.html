@@ -22,7 +22,10 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23721114'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='%23f6efe3' font-family='Georgia,serif'%3ECA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="image" type="image/webp" href="./assets/christmas-morning-wordmark.webp" fetchpriority="high">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XZN7RC7E92"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -50,6 +53,8 @@ body{
   background:#090e20;overflow-x:hidden;-webkit-font-smoothing:antialiased;
 }
 img{max-width:100%;height:auto;display:block}
+picture{display:contents}
+picture>source{display:none}
 a{color:inherit}
 button{font-family:inherit;-webkit-tap-highlight-color:transparent}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -686,7 +691,7 @@ footer a{opacity:.8;margin:0 .6rem;text-decoration:none}
 
   <div class="hero-inner">
     <div class="hero-kicker">Christmas Morning · Cutout Storybook Shop</div>
-    <img class="hero-wordmark" src="./assets/christmas-morning-wordmark.webp" alt="Christmas Morning">
+    <img class="hero-wordmark" src="./assets/christmas-morning-wordmark.webp" width="640" height="377" alt="Christmas Morning" fetchpriority="high" decoding="async">
     <h1>Walk through Christmas morning.</h1>
     <p>Scroll from 11 PM tea to the Nativity and Christmas tree. Tap anywhere to wake the cozy sound effects—and click any cutout to unfold its note &amp; link.</p>
     <div class="hero-hint">✦ Tap for Sound · Scroll the trail · Click any cutout</div>
@@ -705,7 +710,7 @@ footer a{opacity:.8;margin:0 .6rem;text-decoration:none}
   <div class="traveler" id="traveler" aria-label="Chase Arrington traveler">
     <div class="hat-off-icon" aria-hidden="true">🎩 Hat off</div>
     <div class="traveler-flip">
-      <img class="chase-face" src="./assets/silhouettes/chase-sil.png" alt="Chase Arrington silhouette">
+      <picture><source type="image/webp" srcset="./assets/silhouettes/chase-sil.webp"><img class="chase-face" src="./assets/silhouettes/chase-sil.png" width="211" height="260" alt="Chase Arrington silhouette" decoding="async"></picture>
     </div>
   </div>
 
@@ -729,7 +734,7 @@ footer a{opacity:.8;margin:0 .6rem;text-decoration:none}
             data-pop-cta="Shop Darjeeling Tea →"
             data-pop-href="https://www.amazon.com/s?k=Darjeeling+loose+leaf+tea&utm_source=chasearrington&utm_medium=shop&utm_campaign=christmas_morning_storybook&utm_content=darjeeling_tea"
             data-track="darjeeling_tea">
-            <img src="./assets/silhouettes/tea-sil.png" alt="Stoneware mug of Darjeeling tea">
+            <picture><source type="image/webp" srcset="./assets/silhouettes/tea-sil.webp"><img src="./assets/silhouettes/tea-sil.png" width="540" height="449" alt="Stoneware mug of Darjeeling tea" loading="lazy" decoding="async"></picture>
             <span class="pin-dot" style="right:16%;top:22%">+</span>
           </button>
         </div>
@@ -757,7 +762,7 @@ footer a{opacity:.8;margin:0 .6rem;text-decoration:none}
             data-pop-href="#waitlist"
             data-pop-same="true"
             data-track="scout_journal_waitlist">
-            <img src="./assets/silhouettes/scout-sil.png" alt="SCOUT pocket field journal open">
+            <picture><source type="image/webp" srcset="./assets/silhouettes/scout-sil.webp"><img src="./assets/silhouettes/scout-sil.png" width="400" height="144" alt="SCOUT pocket field journal open" loading="lazy" decoding="async"></picture>
             <span class="pin-dot" style="left:8%;top:12%">+</span>
           </button>
 
@@ -778,7 +783,7 @@ footer a{opacity:.8;margin:0 .6rem;text-decoration:none}
             data-pop-extra-cta="Churchill Fountain Pen →"
             data-pop-extra-href="https://conwaystewart.com/en-us/products/churchill-tortoiseshell?utm_source=chasearrington&utm_medium=shop&utm_campaign=christmas_morning_storybook&utm_content=churchill_pen"
             data-track="smootherpro_brass_pen">
-            <img src="./assets/silhouettes/brass-pen-sil.png" alt="Full-length SMOOTHERPRO solid brass bolt action pen from clip to tip">
+            <picture><source type="image/webp" srcset="./assets/silhouettes/brass-pen-sil.webp"><img src="./assets/silhouettes/brass-pen-sil.png" width="560" height="75" alt="Full-length SMOOTHERPRO solid brass bolt action pen from clip to tip" loading="lazy" decoding="async"></picture>
             <span class="pin-dot" style="right:10%;top:-14px">+</span>
           </button>
 
@@ -791,7 +796,7 @@ footer a{opacity:.8;margin:0 .6rem;text-decoration:none}
             data-pop-cta="Buy at Dingbats →"
             data-pop-href="https://us.dingbats-notebooks.com/?ref=Chase&utm_source=chasearrington&utm_medium=shop&utm_campaign=christmas_morning_storybook&utm_content=dingbats_journal"
             data-track="dingbats_journal">
-            <img src="./assets/silhouettes/dingbats-sil.png" alt="Dingbats grid journal">
+            <picture><source type="image/webp" srcset="./assets/silhouettes/dingbats-sil.webp"><img src="./assets/silhouettes/dingbats-sil.png" width="419" height="420" alt="Dingbats grid journal" loading="lazy" decoding="async"></picture>
             <span class="pin-dot" style="right:4px;top:4px">+</span>
           </button>
         </div>
@@ -814,7 +819,7 @@ footer a{opacity:.8;margin:0 .6rem;text-decoration:none}
             data-pop-href="#scene-coffee"
             data-pop-same="true"
             data-track="morning_lemon_water">
-            <img src="./assets/silhouettes/water-lemon-sil.png" alt="Clear glass of water with fresh yellow lemon slice inside">
+            <picture><source type="image/webp" srcset="./assets/silhouettes/water-lemon-sil.webp"><img src="./assets/silhouettes/water-lemon-sil.png" width="310" height="421" alt="Clear glass of water with fresh yellow lemon slice inside" loading="lazy" decoding="async"></picture>
             <span class="pin-dot" style="right:-6px;top:36%">+</span>
           </button>
         </div>
@@ -842,7 +847,7 @@ footer a{opacity:.8;margin:0 .6rem;text-decoration:none}
             data-pop-cta="Shop French Press →"
             data-pop-href="https://www.amazon.com/s?k=stainless+steel+glass+French+press+coffee+maker&utm_source=chasearrington&utm_medium=shop&utm_campaign=christmas_morning_storybook&utm_content=french_press"
             data-track="french_press">
-            <img src="./assets/silhouettes/frenchpress-sil.png" alt="Glass and steel French press">
+            <picture><source type="image/webp" srcset="./assets/silhouettes/frenchpress-sil.webp"><img src="./assets/silhouettes/frenchpress-sil.png" width="323" height="520" alt="Glass and steel French press" loading="lazy" decoding="async"></picture>
             <span class="pin-dot" style="right:14px;top:24%">+</span>
           </button>
 
@@ -854,7 +859,7 @@ footer a{opacity:.8;margin:0 .6rem;text-decoration:none}
             data-pop-cta="Buy at Yeti →"
             data-pop-href="https://www.yeti.com/drinkware/coffee-tea/mugs?utm_source=chasearrington&utm_medium=shop&utm_campaign=christmas_morning_storybook&utm_content=yeti_mug"
             data-track="yeti_mug">
-            <img src="./assets/silhouettes/yeti-sil.png" alt="Black Yeti Rambler mug">
+            <picture><source type="image/webp" srcset="./assets/silhouettes/yeti-sil.webp"><img src="./assets/silhouettes/yeti-sil.png" width="380" height="327" alt="Black Yeti Rambler mug" loading="lazy" decoding="async"></picture>
             <span class="pin-dot" style="left:8px;top:16%">+</span>
           </button>
         </div>
@@ -896,7 +901,7 @@ footer a{opacity:.8;margin:0 .6rem;text-decoration:none}
             data-pop-href="./dutch-baby-recipe.pdf"
             data-pop-modal="true"
             data-track="dutch_baby_prep_scout">
-            <img src="./assets/silhouettes/prep-fade.png" alt="Eggs, butter, flour and whisk on kitchen counter">
+            <picture><source type="image/webp" srcset="./assets/silhouettes/prep-fade.webp"><img src="./assets/silhouettes/prep-fade.png" width="600" height="450" alt="Eggs, butter, flour and whisk on kitchen counter" loading="lazy" decoding="async"></picture>
             <span class="pin-dot" style="left:48%;top:46%">+</span>
           </button>
         </div>
@@ -916,7 +921,7 @@ footer a{opacity:.8;margin:0 .6rem;text-decoration:none}
           <div class="oven-window">
             <div class="oven-cavity">
               <div class="oven-lamp" aria-hidden="true"></div>
-              <img class="oven-skillet-sil" src="./assets/silhouettes/skillet-sil.png" alt="Golden Dutch Baby rising inside cast-iron skillet">
+              <picture><source type="image/webp" srcset="./assets/silhouettes/skillet-sil.webp"><img class="oven-skillet-sil" src="./assets/silhouettes/skillet-sil.png" width="500" height="252" alt="Golden Dutch Baby rising inside cast-iron skillet" loading="lazy" decoding="async"></picture>
             </div>
             <div class="oven-door" aria-hidden="true"></div>
           </div>
@@ -955,7 +960,7 @@ footer a{opacity:.8;margin:0 .6rem;text-decoration:none}
             data-pop-extra-cta="Download PDF →"
             data-pop-extra-href="./dutch-baby-recipe.pdf"
             data-track="dutch_baby_recipe_scout">
-            <img src="./assets/silhouettes/plated-fade.png" alt="Golden Dutch Baby with fresh lemon and powdered sugar">
+            <picture><source type="image/webp" srcset="./assets/silhouettes/plated-fade.webp"><img src="./assets/silhouettes/plated-fade.png" width="600" height="381" alt="Golden Dutch Baby with fresh lemon and powdered sugar" loading="lazy" decoding="async"></picture>
             <span class="pin-dot" style="left:46%;top:42%">+</span>
           </button>
         </div>
@@ -997,7 +1002,7 @@ footer a{opacity:.8;margin:0 .6rem;text-decoration:none}
             data-pop-cta="View Olive-Wood Nativities →"
             data-pop-href="https://www.amazon.com/s?k=hand+carved+olive+wood+nativity+set+Bethlehem&utm_source=chasearrington&utm_medium=shop&utm_campaign=christmas_morning_storybook&utm_content=olive_wood_nativity"
             data-track="nativity_set">
-            <img src="./assets/silhouettes/nativity-sil.png" alt="Hand-carved olive-wood Nativity figures">
+            <picture><source type="image/webp" srcset="./assets/silhouettes/nativity-sil.webp"><img src="./assets/silhouettes/nativity-sil.png" width="547" height="517" alt="Hand-carved olive-wood Nativity figures" loading="lazy" decoding="async"></picture>
             <span class="pin-dot" style="left:48%;top:50%">+</span>
           </button>
         </div>
@@ -1017,8 +1022,8 @@ footer a{opacity:.8;margin:0 .6rem;text-decoration:none}
         <div class="scene-label"><span class="line"></span>8:45 AM · Opening Gifts Under the Tree</div>
         <div class="cutout-stage" style="min-height:420px">
           <!-- Real Lit Christmas Tree with Wrapped Gifts Underneath -->
-          <img src="./assets/silhouettes/christmas-tree-sil.png" alt="Lit evergreen Christmas tree with wrapped gifts underneath"
-            style="width:min(310px,78%);filter:drop-shadow(0 24px 32px rgba(36,23,16,.28));pointer-events:none">
+          <picture><source type="image/webp" srcset="./assets/silhouettes/christmas-tree-sil.webp"><img src="./assets/silhouettes/christmas-tree-sil.png" width="357" height="560" alt="Lit evergreen Christmas tree with wrapped gifts underneath" loading="lazy" decoding="async"
+            style="width:min(310px,78%);filter:drop-shadow(0 24px 32px rgba(36,23,16,.28));pointer-events:none"></picture>
 
           <!-- Wynnie, Hunter & Kay Hardcover Book tucked under the tree -->
           <button type="button" class="sil-obj sil-abs" style="left:4%;bottom:8%;transform:rotate(-7deg);--hover-rot:-2deg;z-index:12" aria-label="Wynnie, Hunter & Kay picture book"
@@ -1030,7 +1035,7 @@ footer a{opacity:.8;margin:0 .6rem;text-decoration:none}
             data-pop-href="#waitlist"
             data-pop-same="true"
             data-track="wynnie_hunter_kay_waitlist">
-            <div class="whk-book"><img src="./assets/wynnie-hunter-kay.jpg" alt="Wynnie, Hunter & Kay book cover"></div>
+            <div class="whk-book"><picture><source type="image/webp" srcset="./assets/wynnie-hunter-kay-320.webp 320w, ./assets/wynnie-hunter-kay.webp 480w" sizes="152px"><img src="./assets/wynnie-hunter-kay-320.jpg" srcset="./assets/wynnie-hunter-kay-320.jpg 320w, ./assets/wynnie-hunter-kay.jpg 480w" sizes="152px" width="480" height="720" alt="Wynnie, Hunter & Kay book cover" loading="lazy" decoding="async"></picture></div>
             <span class="pin-dot" style="right:-6px;top:-6px">+</span>
           </button>
 
@@ -1047,7 +1052,7 @@ footer a{opacity:.8;margin:0 .6rem;text-decoration:none}
             data-track="christmas_morning_ep">
             <div class="lp-wrap">
               <div class="vinyl-disc" aria-hidden="true"></div>
-              <img class="lp-sleeve-img" src="./assets/sleeve-front.jpg" alt="Christmas Morning EP album cover">
+              <picture><source type="image/webp" srcset="./assets/sleeve-front-400.webp 400w, ./assets/sleeve-front.webp 960w" sizes="185px"><img class="lp-sleeve-img" src="./assets/sleeve-front-400.jpg" srcset="./assets/sleeve-front-400.jpg 400w, ./assets/sleeve-front.jpg 960w" sizes="185px" width="960" height="960" alt="Christmas Morning EP album cover" loading="lazy" decoding="async"></picture>
             </div>
             <span class="pin-dot" style="left:6px;top:6px;z-index:10">+</span>
           </button>
@@ -1098,11 +1103,11 @@ footer a{opacity:.8;margin:0 .6rem;text-decoration:none}
     </div>
     <div class="quiet-grid">
       <a class="quiet-card" href="mailto:chase@chasearrington.com?subject=Grow%20business%20with%20Arrington%20Group" data-track="work_arrington_group">
-        <img src="./assets/arrington-workbook.png" alt="Arrington Group">
+        <picture><source type="image/webp" srcset="./assets/arrington-workbook.webp"><img src="./assets/arrington-workbook.png" width="160" height="90" alt="Arrington Group" loading="lazy" decoding="async"></picture>
         <div><strong>Arrington Group</strong><span>Brand, marketing, and growth advisory for founders.</span></div>
       </a>
       <a class="quiet-card" href="mailto:chase@chasearrington.com?subject=Dale%20Carnegie%20Leadership%20Training" data-track="work_dale_carnegie">
-        <img src="./assets/dale-carnegie.jpg" alt="Dale Carnegie leadership training">
+        <picture><source type="image/webp" srcset="./assets/dale-carnegie.webp"><img src="./assets/dale-carnegie-160.jpg" width="160" height="160" alt="Dale Carnegie leadership training" loading="lazy" decoding="async"></picture>
         <div><strong>Dale Carnegie Leadership Training</strong><span>Relationship-driven leadership and sales training for teams.</span></div>
       </a>
     </div>
