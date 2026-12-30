@@ -73,6 +73,10 @@ var NEWSLETTER_FORM_ACTION = "https://app.kit.com/forms/10352908/subscriptions";
       send("listen_cta_click", { link_url: href, page_path: PAGE });
       return;
     }
+    if (a.classList.contains("wisdom-cta")) {
+      send("wisdom_challenge_click", { link_url: a.href, page_path: PAGE });
+      return;
+    }
     if (/open\.spotify\.com\/playlist\//.test(href)) {
       var placement = a.classList.contains("playlist-callout") ? "listen_banner"
                     : a.classList.contains("shop-card") ? "shop_favorite_things" : "other";
@@ -108,6 +112,16 @@ var NEWSLETTER_FORM_ACTION = "https://app.kit.com/forms/10352908/subscriptions";
       if (input && input.value && input.value.indexOf("@") > 0) {
         send("newsletter_cta_click", { page_path: PAGE });
       }
+    });
+  }
+
+  var wisdomVideo = document.getElementById("wisdomVideo");
+  if (wisdomVideo) {
+    var wisdomPlayed = false;
+    wisdomVideo.addEventListener("play", function () {
+      if (wisdomPlayed) return;
+      wisdomPlayed = true;
+      send("wisdom_challenge_video_play", { page_path: PAGE });
     });
   }
 
