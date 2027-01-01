@@ -17,8 +17,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://www.youtube-nocookie.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/hero-1920.jpg" imagesrcset="img/hero-1100.jpg 1100w, img/hero-1920.jpg 1920w" imagesizes="100vw">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:wght@400;500;600&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="image" type="image/webp" href="img/hero-1100.webp" imagesrcset="img/hero-1100.webp 1100w, img/hero-1920.webp 1920w" imagesizes="100vw" fetchpriority="high">
 <link rel="stylesheet" href="/styles.css">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XZN7RC7E92"></script>
@@ -49,7 +51,16 @@ body.tts{background:var(--night);color:var(--cream);overflow-x:hidden}
 
 /* Hero */
 .hero-tts{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
-.hero-bg{position:absolute;inset:0;z-index:-2;background:#1a0a0c url("img/hero-1920.jpg") 62% 50%/cover no-repeat}
+.hero-bg{position:absolute;inset:0;z-index:-2;background:#1a0a0c url("img/hero-1100.jpg") 62% 50%/cover no-repeat}
+@supports (background-image: url("img/hero-1100.webp")){
+  .hero-bg{background-image:url("img/hero-1100.webp")}
+}
+@media (min-width:1101px){
+  .hero-bg{background-image:url("img/hero-1920.jpg")}
+  @supports (background-image: url("img/hero-1920.webp")){
+    .hero-bg{background-image:url("img/hero-1920.webp")}
+  }
+}
 .hero-scrim{position:absolute;inset:0;z-index:-1;background:
   radial-gradient(ellipse 70% 55% at 50% -10%, rgba(232,207,150,.20), transparent 60%),
   linear-gradient(90deg, rgba(11,7,9,.92) 0%, rgba(11,7,9,.72) 38%, rgba(11,7,9,.25) 70%, rgba(11,7,9,.45) 100%),
@@ -218,7 +229,7 @@ body.tts{background:var(--night);color:var(--cream);overflow-x:hidden}
       <div class="frame">
         <div class="screen" id="screen" role="tabpanel" aria-labelledby="tab-full">
           <button type="button" class="poster" id="poster" data-play="full" aria-label="Play the full movie, 'Tis The Season">
-            <img id="posterImg" src="img/poster-full-movie.jpg" alt="'Tis The Season title card" width="1280" height="720">
+            <picture><source type="image/webp" srcset="img/poster-full-movie.webp"><img id="posterImg" src="img/poster-full-movie.jpg" alt="'Tis The Season title card" width="1280" height="720" decoding="async"></picture>
             <span class="play-badge" aria-hidden="true"></span>
             <span class="poster-label" id="posterLabel">Full Movie &middot; 31 min</span>
           </button>
@@ -264,7 +275,7 @@ body.tts{background:var(--night);color:var(--cream);overflow-x:hidden}
     </div>
     <div class="row">
       <a class="card" href="/listen/" data-internal data-card="christmas_morning">
-        <div class="thumb square"><img src="img/card-christmas-morning.jpg" alt="Christmas Morning album sleeve" width="960" height="960" loading="lazy"></div>
+        <div class="thumb square"><picture><source type="image/webp" srcset="img/card-christmas-morning-400.webp 400w, img/card-christmas-morning.webp 960w" sizes="(max-width: 799px) 100vw, 360px"><img src="img/card-christmas-morning-400.jpg" srcset="img/card-christmas-morning-400.jpg 400w, img/card-christmas-morning.jpg 960w" sizes="(max-width: 799px) 100vw, 360px" alt="Christmas Morning album sleeve" width="960" height="960" loading="lazy" decoding="async"></picture></div>
         <div class="body">
           <p class="kind">Album</p>
           <h3>Christmas Morning</h3>
@@ -273,7 +284,7 @@ body.tts{background:var(--night);color:var(--cream);overflow-x:hidden}
         </div>
       </a>
       <a class="card" href="/brothers-in-blues/" data-internal data-card="brothers_in_blues">
-        <div class="thumb"><img src="img/card-brothers-in-blues.jpg" alt="Behind the scenes on the Brothers In Blues documentary" width="1200" height="675" loading="lazy"></div>
+        <div class="thumb"><picture><source type="image/webp" srcset="img/card-brothers-in-blues.webp"><img src="img/card-brothers-in-blues.jpg" alt="Behind the scenes on the Brothers In Blues documentary" width="1200" height="675" loading="lazy" decoding="async"></picture></div>
         <div class="body">
           <p class="kind">Documentary</p>
           <h3>Brothers In Blues</h3>
@@ -282,7 +293,7 @@ body.tts{background:var(--night);color:var(--cream);overflow-x:hidden}
         </div>
       </a>
       <a class="card" href="/work/" data-internal data-card="selected_works">
-        <div class="thumb"><img src="img/card-selected-works.jpg" alt="Discovering Purpose: The World Needs You, featured on the Selected Works page" width="1280" height="720" loading="lazy"></div>
+        <div class="thumb"><picture><source type="image/webp" srcset="img/card-selected-works.webp"><img src="img/card-selected-works.jpg" alt="Discovering Purpose: The World Needs You, featured on the Selected Works page" width="1280" height="720" loading="lazy" decoding="async"></picture></div>
         <div class="body">
           <p class="kind">Film &amp; Video</p>
           <h3>Selected Works</h3>
@@ -329,7 +340,7 @@ body.tts{background:var(--night);color:var(--cream);overflow-x:hidden}
   </div>
 </footer>
 
-<script src="/script.js"></script>
+<script src="/script.js" defer></script>
 <script>
 (function () {
   var KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content"];
@@ -386,8 +397,8 @@ body.tts{background:var(--night);color:var(--cream);overflow-x:hidden}
 
   // Screening room
   var FILMS = {
-    full: { id: "Nw1bTjd6tFk", title: "\u2019Tis The Season \u2014 Full Movie", poster: "img/poster-full-movie.jpg", alt: "\u2019Tis The Season title card", label: "Full Movie \u00b7 31 min", event: "christmas_movie_play_full" },
-    trailer: { id: "fKse-xcWrRw", title: "\u2019Tis The Season \u2014 Teaser Trailer", poster: "img/poster-teaser.jpg", alt: "\u2019Tis The Season teaser trailer title card", label: "Teaser Trailer \u00b7 24 sec", event: "christmas_movie_play_trailer" }
+    full: { id: "Nw1bTjd6tFk", title: "\u2019Tis The Season \u2014 Full Movie", poster: "img/poster-full-movie.jpg", posterWebp: "img/poster-full-movie.webp", alt: "\u2019Tis The Season title card", label: "Full Movie \u00b7 31 min", event: "christmas_movie_play_full" },
+    trailer: { id: "fKse-xcWrRw", title: "\u2019Tis The Season \u2014 Teaser Trailer", poster: "img/poster-teaser.jpg", posterWebp: "img/poster-teaser.webp", alt: "\u2019Tis The Season teaser trailer title card", label: "Teaser Trailer \u00b7 24 sec", event: "christmas_movie_play_trailer" }
   };
   var screen = document.getElementById("screen");
   var tabs = { full: document.getElementById("tab-full"), trailer: document.getElementById("tab-trailer") };
@@ -398,7 +409,7 @@ body.tts{background:var(--night);color:var(--cream);overflow-x:hidden}
   function posterHTML(key) {
     var f = FILMS[key];
     return '<button type="button" class="poster" id="poster" data-play="' + key + '" aria-label="Play ' + f.title.replace(/"/g, "") + '">' +
-      '<img id="posterImg" src="' + f.poster + '" alt="' + f.alt + '" width="1280" height="720">' +
+      '<picture><source type="image/webp" srcset="' + f.posterWebp + '"><img id="posterImg" src="' + f.poster + '" alt="' + f.alt + '" width="1280" height="720" decoding="async"></picture>' +
       '<span class="play-badge" aria-hidden="true"></span>' +
       '<span class="poster-label" id="posterLabel">' + f.label + '</span></button>';
   }

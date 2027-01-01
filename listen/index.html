@@ -20,7 +20,10 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23721114'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='%23f6efe3' font-family='Georgia,serif'%3ECA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="image" type="image/avif" href="../assets/sleeve-front-800.avif" imagesrcset="../assets/sleeve-front-800.avif 800w, ../assets/sleeve-front.avif 960w" imagesizes="(max-width: 699px) 72vw, 280px" fetchpriority="high">
 <link rel="stylesheet" href="../styles.css">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XZN7RC7E92"></script>
@@ -43,7 +46,11 @@
   </nav>
 </header>
 <main class="listen-main">
-  <img class="listen-cover" src="../assets/sleeve-front.jpg" width="960" height="960" alt="Christmas Morning album cover by Chase Arrington">
+  <picture>
+    <source type="image/avif" srcset="../assets/sleeve-front-800.avif 800w, ../assets/sleeve-front.avif 960w" sizes="(max-width: 699px) 72vw, 280px">
+    <source type="image/webp" srcset="../assets/sleeve-front-560.webp 560w, ../assets/sleeve-front-800.webp 800w" sizes="(max-width: 699px) 72vw, 280px">
+    <img class="listen-cover" src="../assets/sleeve-front-560.jpg" srcset="../assets/sleeve-front-560.jpg 560w, ../assets/sleeve-front-800.jpg 800w, ../assets/sleeve-front.jpg 960w" sizes="(max-width: 699px) 72vw, 280px" width="960" height="960" alt="Christmas Morning album cover by Chase Arrington" fetchpriority="high" decoding="async">
+  </picture>
   <p class="eyebrow">Christmas Morning</p>
   <h1>Choose a music service</h1>
   <a class="playlist-callout" href="https://open.spotify.com/playlist/0vayy360nHGmo5jhF0isiP" target="_blank" rel="noopener noreferrer">
@@ -126,6 +133,6 @@
   </div>
 </section>
 
-<script src="../script.js"></script>
+<script src="../script.js" defer></script>
 </body>
 </html>
