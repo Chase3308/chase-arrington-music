@@ -33,31 +33,6 @@ var NEWSLETTER_FORM_ACTION = "https://app.kit.com/forms/10352908/subscriptions";
   });
 })();
 
-// Wisdom Challenge hero: click-to-load YouTube facade. GA fires on the play click.
-(function () {
-  var player = document.getElementById("wisdomPlayer");
-  var poster = document.getElementById("wisdomPoster");
-  if (!player || !poster) return;
-  poster.addEventListener("click", function () {
-    if (typeof window.gtag === "function") {
-      try {
-        window.gtag("event", "wisdom_challenge_video_play", {
-          page_path: location.pathname.replace(/index\.html$/, "")
-        });
-      } catch (e) {}
-    }
-    var f = document.createElement("iframe");
-    f.src = "https://www.youtube-nocookie.com/embed/nQSU22FUl-g?autoplay=1&rel=0&modestbranding=1&playsinline=1";
-    f.title = "More music in 2027, and the 31-Day Wisdom Challenge — Chase Arrington (YouTube)";
-    f.allow = "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share";
-    f.referrerPolicy = "strict-origin-when-cross-origin";
-    f.allowFullscreen = true;
-    f.id = "wisdomFrame";
-    player.innerHTML = "";
-    player.appendChild(f);
-  });
-})();
-
 // Google Analytics 4 — lightweight click/interaction events. Sends nothing if gtag is absent.
 (function () {
   if (typeof window.gtag !== "function") return;
@@ -96,10 +71,6 @@ var NEWSLETTER_FORM_ACTION = "https://app.kit.com/forms/10352908/subscriptions";
 
     if (a.classList.contains("hero-listen")) {
       send("listen_cta_click", { link_url: href, page_path: PAGE });
-      return;
-    }
-    if (a.classList.contains("wisdom-cta")) {
-      send("wisdom_challenge_click", { link_url: a.href, page_path: PAGE });
       return;
     }
     if (/open\.spotify\.com\/playlist\//.test(href)) {
